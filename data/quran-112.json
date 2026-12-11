@@ -1,0 +1,1139 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "quran.112",
+  "documentType": "quran",
+  "revision": "claude-opus-q112-r2",
+  "work": {
+    "title": "Surah 112 · Al-Ikhlas",
+    "titleArabic": "سُورَةُ الإخلاص",
+    "language": "ar",
+    "identifiers": {
+      "source": "https://tanzil.net/docs/download"
+    }
+  },
+  "rights": {
+    "license": "Source: CC-BY-3.0; generated layers: CC0-1.0",
+    "attribution": "Tanzil Project",
+    "notes": "The source Arabic is reproduced verbatim under its stated terms. Claude Opus translations and analyses are unreviewed machine-generated data."
+  },
+  "structure": [
+    {
+      "id": "work.q112",
+      "type": "work",
+      "order": 1,
+      "label": "Surah 112 · Al-Ikhlas"
+    },
+    {
+      "id": "section.q112.surah",
+      "type": "section",
+      "order": 1,
+      "parentId": "work.q112",
+      "label": "Surah 112 · Al-Ikhlas"
+    },
+    {
+      "id": "verse.q112.1",
+      "type": "verse",
+      "order": 1,
+      "parentId": "section.q112.surah",
+      "citation": "Quran 112:1"
+    },
+    {
+      "id": "verse.q112.2",
+      "type": "verse",
+      "order": 2,
+      "parentId": "section.q112.surah",
+      "citation": "Quran 112:2"
+    },
+    {
+      "id": "verse.q112.3",
+      "type": "verse",
+      "order": 3,
+      "parentId": "section.q112.surah",
+      "citation": "Quran 112:3"
+    },
+    {
+      "id": "verse.q112.4",
+      "type": "verse",
+      "order": 4,
+      "parentId": "section.q112.surah",
+      "citation": "Quran 112:4"
+    }
+  ],
+  "content": {
+    "source": {
+      "id": "layer.ar",
+      "language": "ar",
+      "direction": "rtl",
+      "revision": "q112-source-2026-08-29",
+      "label": "Arabic text",
+      "provenanceIds": [
+        "prov.source"
+      ]
+    },
+    "gloss": {
+      "id": "layer.en.gloss",
+      "language": "en",
+      "direction": "ltr",
+      "revision": "claude-opus-q112-r2-gloss",
+      "label": "Claude Opus contextual word glosses",
+      "provenanceIds": [
+        "prov.machine"
+      ],
+      "metadata": {
+        "reviewStatus": "unreviewed",
+        "suitability": "technical-prototype-only"
+      },
+      "alignment": {
+        "granularity": "word",
+        "precision": "exact",
+        "relation": "translation",
+        "method": "machine",
+        "reviewStatus": "unreviewed",
+        "provenanceIds": [
+          "prov.machine"
+        ],
+        "notes": "Exact token-boundary alignment to a Claude Opus contextual gloss; linguistic content remains unreviewed."
+      }
+    },
+    "translation": {
+      "id": "layer.en.poc",
+      "language": "en",
+      "direction": "ltr",
+      "revision": "claude-opus-q112-r2-translation",
+      "label": "Claude Opus translation (proof of concept)",
+      "provenanceIds": [
+        "prov.machine"
+      ],
+      "metadata": {
+        "reviewStatus": "unreviewed",
+        "suitability": "technical-prototype-only"
+      },
+      "fallbackAlignment": {
+        "granularity": "unit",
+        "precision": "broad",
+        "relation": "translation",
+        "method": "machine",
+        "confidence": 0.76,
+        "reviewStatus": "unreviewed",
+        "provenanceIds": [
+          "prov.machine"
+        ],
+        "notes": "Conservative complete-unit fallback for the editorial translation."
+      }
+    }
+  },
+  "units": [
+    {
+      "id": "ar.q112.1",
+      "structureNodeId": "verse.q112.1",
+      "order": 1,
+      "arabic": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+      "tokens": [
+        {
+          "text": "قُلْ",
+          "contextualGloss": "say — a command addressed to the Prophet, introducing the declaration that follows",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.642-627-644.verb",
+          "morphology": {
+            "segments": [
+              {
+                "role": "stem",
+                "text": "قُلْ",
+                "pos": "verb",
+                "features": [
+                  "imperative",
+                  "hollow-root-shortened"
+                ]
+              }
+            ],
+            "pos": "verb",
+            "features": [
+              "mood:imperative",
+              "person:2",
+              "number:singular",
+              "gender:masculine",
+              "voice:active",
+              "verb-form:I"
+            ]
+          }
+        },
+        {
+          "text": "هُوَ",
+          "contextualGloss": "he — the subject pronoun pointing to the One being defined",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.647-648.pronoun",
+          "morphology": {
+            "segments": [
+              {
+                "role": "stem",
+                "text": "هُوَ",
+                "pos": "pronoun",
+                "features": [
+                  "independent"
+                ]
+              }
+            ],
+            "pos": "pronoun",
+            "features": [
+              "person:3",
+              "number:singular",
+              "gender:masculine",
+              "independent-pronoun",
+              "nominative"
+            ]
+          }
+        },
+        {
+          "text": "ٱللَّهُ",
+          "contextualGloss": "God — the divine name, predicate identifying who \"He\" is",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.627-644-644-647.proper-noun",
+          "morphology": {
+            "segments": [
+              {
+                "role": "stem",
+                "text": "ٱللَّهُ",
+                "pos": "proper noun",
+                "features": [
+                  "divine-name",
+                  "inseparable-article"
+                ]
+              }
+            ],
+            "annotations": [
+              {
+                "id": "ar.q112.1.w3.annotation.1",
+                "type": "custom",
+                "ranges": [
+                  {
+                    "start": 0,
+                    "end": 7
+                  }
+                ],
+                "value": "The article is fused into the divine name and is not separated as a clitic."
+              }
+            ],
+            "pos": "proper noun",
+            "features": [
+              "definite",
+              "case:nominative",
+              "divine-name"
+            ]
+          }
+        },
+        {
+          "text": "أَحَدٌ",
+          "contextualGloss": "one — uniquely and indivisibly one, standing as a further predicate",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.627-62d-62f.noun",
+          "morphology": {
+            "segments": [
+              {
+                "role": "stem",
+                "text": "أَحَدٌ",
+                "pos": "noun",
+                "features": [
+                  "nunation-retained-with-stem"
+                ]
+              }
+            ],
+            "annotations": [
+              {
+                "id": "ar.q112.1.w4.root",
+                "type": "root-radical",
+                "ranges": [
+                  {
+                    "start": 0,
+                    "end": 2
+                  },
+                  {
+                    "start": 2,
+                    "end": 4
+                  },
+                  {
+                    "start": 4,
+                    "end": 6
+                  }
+                ],
+                "value": "أ ح د"
+              },
+              {
+                "id": "ar.q112.1.w4.annotation.1",
+                "type": "custom",
+                "ranges": [
+                  {
+                    "start": 0,
+                    "end": 6
+                  }
+                ],
+                "value": "Final tanwin marks indefinite nominative and stays with the base letter."
+              }
+            ],
+            "pos": "noun",
+            "features": [
+              "indefinite",
+              "case:nominative",
+              "number:singular",
+              "gender:masculine",
+              "tanwin"
+            ]
+          }
+        }
+      ],
+      "glossUnitId": "en.gloss.q112.1",
+      "translation": {
+        "id": "en.poc.q112.1",
+        "text": "Say: He is God, One alone."
+      }
+    },
+    {
+      "id": "ar.q112.2",
+      "structureNodeId": "verse.q112.2",
+      "order": 2,
+      "arabic": "ٱللَّهُ ٱلصَّمَدُ",
+      "tokens": [
+        {
+          "text": "ٱللَّهُ",
+          "contextualGloss": "God — the divine name as subject of this second declaration",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.627-644-644-647.proper-noun",
+          "morphology": {
+            "segments": [
+              {
+                "role": "stem",
+                "text": "ٱللَّهُ",
+                "pos": "proper noun",
+                "features": [
+                  "divine-name",
+                  "inseparable-article"
+                ]
+              }
+            ],
+            "annotations": [
+              {
+                "id": "ar.q112.2.w1.annotation.1",
+                "type": "custom",
+                "ranges": [
+                  {
+                    "start": 0,
+                    "end": 7
+                  }
+                ],
+                "value": "The article is fused into the divine name and is not separated as a clitic."
+              }
+            ],
+            "pos": "proper noun",
+            "features": [
+              "definite",
+              "case:nominative",
+              "divine-name"
+            ]
+          }
+        },
+        {
+          "text": "ٱلصَّمَدُ",
+          "contextualGloss": "the Self-Sufficient One sought by all — definite predicate with the attached article",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.635-645-62f.noun",
+          "morphology": {
+            "segments": [
+              {
+                "role": "prefix",
+                "text": "ٱل",
+                "pos": "determiner",
+                "features": [
+                  "definite-article"
+                ]
+              },
+              {
+                "role": "stem",
+                "text": "صَّمَدُ",
+                "pos": "noun",
+                "features": [
+                  "sun-letter-assimilation",
+                  "case:nominative"
+                ]
+              }
+            ],
+            "annotations": [
+              {
+                "id": "ar.q112.2.w2.root",
+                "type": "root-radical",
+                "ranges": [
+                  {
+                    "start": 2,
+                    "end": 5
+                  },
+                  {
+                    "start": 5,
+                    "end": 7
+                  },
+                  {
+                    "start": 7,
+                    "end": 9
+                  }
+                ],
+                "value": "ص م د"
+              },
+              {
+                "id": "ar.q112.2.w2.annotation.1",
+                "type": "custom",
+                "ranges": [
+                  {
+                    "start": 0,
+                    "end": 2
+                  },
+                  {
+                    "start": 2,
+                    "end": 9
+                  }
+                ],
+                "value": "The shadda on the sun letter marks assimilation of the article's lam and remains with the stem."
+              }
+            ],
+            "pos": "noun",
+            "features": [
+              "definite",
+              "case:nominative",
+              "number:singular",
+              "gender:masculine",
+              "pattern:فَعَل"
+            ]
+          }
+        }
+      ],
+      "glossUnitId": "en.gloss.q112.2",
+      "translation": {
+        "id": "en.poc.q112.2",
+        "text": "God, the Eternal Refuge on whom all depend."
+      }
+    },
+    {
+      "id": "ar.q112.3",
+      "structureNodeId": "verse.q112.3",
+      "order": 3,
+      "arabic": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+      "tokens": [
+        {
+          "text": "لَمْ",
+          "contextualGloss": "did not — negation particle turning the following jussive verb into a completed past denial",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.644-645.particle",
+          "morphology": {
+            "segments": [
+              {
+                "role": "stem",
+                "text": "لَمْ",
+                "pos": "particle",
+                "features": [
+                  "negative"
+                ]
+              }
+            ],
+            "pos": "particle",
+            "features": [
+              "negation",
+              "governs-jussive",
+              "past-reference"
+            ]
+          }
+        },
+        {
+          "text": "يَلِدْ",
+          "contextualGloss": "beget — He fathered no offspring, jussive after the negator",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.648-644-62f.verb",
+          "morphology": {
+            "segments": [
+              {
+                "role": "prefix",
+                "text": "يَ",
+                "pos": "verb",
+                "features": [
+                  "person:3",
+                  "gender:masculine",
+                  "imperfect-prefix"
+                ]
+              },
+              {
+                "role": "stem",
+                "text": "لِدْ",
+                "pos": "verb",
+                "features": [
+                  "assimilated-waw-dropped",
+                  "jussive-sukun"
+                ]
+              }
+            ],
+            "annotations": [
+              {
+                "id": "ar.q112.3.w2.annotation.1",
+                "type": "custom",
+                "ranges": [
+                  {
+                    "start": 2,
+                    "end": 6
+                  }
+                ],
+                "value": "The root's initial و drops in the imperfect of this assimilated verb."
+              }
+            ],
+            "pos": "verb",
+            "features": [
+              "aspect:imperfect",
+              "mood:jussive",
+              "person:3",
+              "number:singular",
+              "gender:masculine",
+              "voice:active",
+              "verb-form:I"
+            ]
+          }
+        },
+        {
+          "text": "وَلَمْ",
+          "contextualGloss": "and not — the conjunction \"and\" fused to the same past negator",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.644-645.particle",
+          "morphology": {
+            "segments": [
+              {
+                "role": "clitic",
+                "text": "وَ",
+                "pos": "conjunction",
+                "features": [
+                  "coordinating"
+                ]
+              },
+              {
+                "role": "stem",
+                "text": "لَمْ",
+                "pos": "particle",
+                "features": [
+                  "negative"
+                ]
+              }
+            ],
+            "pos": "particle",
+            "features": [
+              "negation",
+              "governs-jussive",
+              "coordinated"
+            ]
+          }
+        },
+        {
+          "text": "يُولَدْ",
+          "contextualGloss": "was He begotten — passive, denying that He was ever born of anything",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.648-644-62f.verb",
+          "morphology": {
+            "segments": [
+              {
+                "role": "prefix",
+                "text": "يُ",
+                "pos": "verb",
+                "features": [
+                  "person:3",
+                  "gender:masculine",
+                  "imperfect-prefix",
+                  "passive-vowelling"
+                ]
+              },
+              {
+                "role": "stem",
+                "text": "ولَدْ",
+                "pos": "verb",
+                "features": [
+                  "passive-stem",
+                  "jussive-sukun"
+                ]
+              }
+            ],
+            "annotations": [
+              {
+                "id": "ar.q112.3.w4.root",
+                "type": "root-radical",
+                "ranges": [
+                  {
+                    "start": 2,
+                    "end": 3
+                  },
+                  {
+                    "start": 3,
+                    "end": 5
+                  },
+                  {
+                    "start": 5,
+                    "end": 7
+                  }
+                ],
+                "value": "و ل د"
+              },
+              {
+                "id": "ar.q112.3.w4.annotation.1",
+                "type": "custom",
+                "ranges": [
+                  {
+                    "start": 0,
+                    "end": 2
+                  },
+                  {
+                    "start": 2,
+                    "end": 7
+                  }
+                ],
+                "value": "The damma on the person prefix together with the stem vowel marks the passive."
+              }
+            ],
+            "pos": "verb",
+            "features": [
+              "aspect:imperfect",
+              "mood:jussive",
+              "person:3",
+              "number:singular",
+              "gender:masculine",
+              "voice:passive",
+              "verb-form:I"
+            ]
+          }
+        }
+      ],
+      "glossUnitId": "en.gloss.q112.3",
+      "translation": {
+        "id": "en.poc.q112.3",
+        "text": "He did not beget, nor was He begotten."
+      }
+    },
+    {
+      "id": "ar.q112.4",
+      "structureNodeId": "verse.q112.4",
+      "order": 4,
+      "arabic": "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ",
+      "tokens": [
+        {
+          "text": "وَلَمْ",
+          "contextualGloss": "and not — coordinating conjunction plus the past-negating particle",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.644-645.particle",
+          "morphology": {
+            "segments": [
+              {
+                "role": "clitic",
+                "text": "وَ",
+                "pos": "conjunction",
+                "features": [
+                  "coordinating"
+                ]
+              },
+              {
+                "role": "stem",
+                "text": "لَمْ",
+                "pos": "particle",
+                "features": [
+                  "negative"
+                ]
+              }
+            ],
+            "pos": "particle",
+            "features": [
+              "negation",
+              "governs-jussive",
+              "coordinated"
+            ]
+          }
+        },
+        {
+          "text": "يَكُن",
+          "contextualGloss": "there has been — the copula \"to be\" in the jussive under the negator",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.643-627-646.verb",
+          "morphology": {
+            "segments": [
+              {
+                "role": "prefix",
+                "text": "يَ",
+                "pos": "verb",
+                "features": [
+                  "person:3",
+                  "gender:masculine",
+                  "imperfect-prefix"
+                ]
+              },
+              {
+                "role": "stem",
+                "text": "كُن",
+                "pos": "verb",
+                "features": [
+                  "hollow-root-shortened",
+                  "jussive"
+                ]
+              }
+            ],
+            "annotations": [
+              {
+                "id": "ar.q112.4.w2.annotation.1",
+                "type": "custom",
+                "ranges": [
+                  {
+                    "start": 2,
+                    "end": 5
+                  }
+                ],
+                "value": "The medial و of the root elides in the shortened jussive form."
+              }
+            ],
+            "pos": "verb",
+            "features": [
+              "aspect:imperfect",
+              "mood:jussive",
+              "person:3",
+              "number:singular",
+              "gender:masculine",
+              "voice:active",
+              "verb-form:I"
+            ]
+          }
+        },
+        {
+          "text": "لَّهُۥ",
+          "contextualGloss": "to Him — the preposition \"to/for\" with the pronoun referring back to God",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.644.preposition",
+          "morphology": {
+            "segments": [
+              {
+                "role": "clitic",
+                "text": "لَّ",
+                "pos": "preposition",
+                "features": [
+                  "attached-preposition"
+                ]
+              },
+              {
+                "role": "suffix",
+                "text": "هُۥ",
+                "pos": "pronoun",
+                "features": [
+                  "person:3",
+                  "number:singular",
+                  "gender:masculine",
+                  "genitive",
+                  "small-waw-lengthening"
+                ]
+              }
+            ],
+            "pos": "preposition",
+            "features": [
+              "prepositional-phrase",
+              "pronoun-suffix:3ms"
+            ]
+          }
+        },
+        {
+          "text": "كُفُوًا",
+          "contextualGloss": "an equal or match — the predicate of \"to be,\" in the accusative",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.643-641-648.noun",
+          "morphology": {
+            "segments": [
+              {
+                "role": "stem",
+                "text": "كُفُوًا",
+                "pos": "noun",
+                "features": [
+                  "accusative-tanwin-retained-with-stem"
+                ]
+              }
+            ],
+            "annotations": [
+              {
+                "id": "ar.q112.4.w4.root",
+                "type": "root-radical",
+                "ranges": [
+                  {
+                    "start": 0,
+                    "end": 2
+                  },
+                  {
+                    "start": 2,
+                    "end": 4
+                  },
+                  {
+                    "start": 6,
+                    "end": 7
+                  }
+                ],
+                "value": "ك ف أ"
+              },
+              {
+                "id": "ar.q112.4.w4.annotation.1",
+                "type": "custom",
+                "ranges": [
+                  {
+                    "start": 0,
+                    "end": 7
+                  }
+                ],
+                "value": "The accusative nunation and its alif seat stay attached to the stem rather than forming a suffix."
+              }
+            ],
+            "pos": "noun",
+            "features": [
+              "indefinite",
+              "case:accusative",
+              "number:singular",
+              "gender:masculine",
+              "tanwin"
+            ]
+          }
+        },
+        {
+          "text": "أَحَدٌۢ",
+          "contextualGloss": "anyone at all — the delayed subject, so that no single being is His equal",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.627-62d-62f.noun",
+          "morphology": {
+            "segments": [
+              {
+                "role": "stem",
+                "text": "أَحَدٌۢ",
+                "pos": "noun",
+                "features": [
+                  "nunation-retained-with-stem",
+                  "iqlab-marker"
+                ]
+              }
+            ],
+            "annotations": [
+              {
+                "id": "ar.q112.4.w5.root",
+                "type": "root-radical",
+                "ranges": [
+                  {
+                    "start": 0,
+                    "end": 2
+                  },
+                  {
+                    "start": 2,
+                    "end": 4
+                  },
+                  {
+                    "start": 4,
+                    "end": 7
+                  }
+                ],
+                "value": "أ ح د"
+              },
+              {
+                "id": "ar.q112.4.w5.annotation.1",
+                "type": "custom",
+                "ranges": [
+                  {
+                    "start": 0,
+                    "end": 7
+                  }
+                ],
+                "value": "The small mim above the tanwin marks iqlab in recitation before the following ب and is not a morpheme."
+              }
+            ],
+            "pos": "noun",
+            "features": [
+              "indefinite",
+              "case:nominative",
+              "number:singular",
+              "gender:masculine",
+              "tanwin"
+            ]
+          }
+        }
+      ],
+      "glossUnitId": "en.gloss.q112.4",
+      "translation": {
+        "id": "en.poc.q112.4",
+        "text": "And there is no one at all comparable to Him."
+      }
+    }
+  ],
+  "lexicon": {
+    "lexemes": [
+      {
+        "id": "lex.642-627-644.verb",
+        "lemma": "قَالَ",
+        "normalized": "قال",
+        "pos": "verb",
+        "rootRef": "root.642-648-644",
+        "senses": [
+          {
+            "id": "lex.642-627-644.verb.sense.machine",
+            "glosses": [
+              "say — a command addressed to the Prophet, introducing the declaration that follows"
+            ],
+            "definition": "Claude Opus contextual analysis; unreviewed technical proof-of-concept data.",
+            "provenanceIds": [
+              "prov.machine"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lex.647-648.pronoun",
+        "lemma": "هُوَ",
+        "normalized": "هو",
+        "pos": "pronoun",
+        "senses": [
+          {
+            "id": "lex.647-648.pronoun.sense.machine",
+            "glosses": [
+              "he — the subject pronoun pointing to the One being defined"
+            ],
+            "definition": "Claude Opus contextual analysis; unreviewed technical proof-of-concept data.",
+            "provenanceIds": [
+              "prov.machine"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lex.627-644-644-647.proper-noun",
+        "lemma": "ٱللَّه",
+        "normalized": "الله",
+        "pos": "proper noun",
+        "senses": [
+          {
+            "id": "lex.627-644-644-647.proper-noun.sense.machine",
+            "glosses": [
+              "God — the divine name, predicate identifying who \"He\" is",
+              "God — the divine name as subject of this second declaration"
+            ],
+            "definition": "Claude Opus contextual analysis; unreviewed technical proof-of-concept data.",
+            "provenanceIds": [
+              "prov.machine"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lex.627-62d-62f.noun",
+        "lemma": "أَحَد",
+        "normalized": "احد",
+        "pos": "noun",
+        "rootRef": "root.623-62d-62f",
+        "senses": [
+          {
+            "id": "lex.627-62d-62f.noun.sense.machine",
+            "glosses": [
+              "one — uniquely and indivisibly one, standing as a further predicate",
+              "anyone at all — the delayed subject, so that no single being is His equal"
+            ],
+            "definition": "Claude Opus contextual analysis; unreviewed technical proof-of-concept data.",
+            "provenanceIds": [
+              "prov.machine"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lex.635-645-62f.noun",
+        "lemma": "صَمَد",
+        "normalized": "صمد",
+        "pos": "noun",
+        "rootRef": "root.635-645-62f",
+        "senses": [
+          {
+            "id": "lex.635-645-62f.noun.sense.machine",
+            "glosses": [
+              "the Self-Sufficient One sought by all — definite predicate with the attached article"
+            ],
+            "definition": "Claude Opus contextual analysis; unreviewed technical proof-of-concept data.",
+            "provenanceIds": [
+              "prov.machine"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lex.644-645.particle",
+        "lemma": "لَم",
+        "normalized": "لم",
+        "pos": "particle",
+        "senses": [
+          {
+            "id": "lex.644-645.particle.sense.machine",
+            "glosses": [
+              "did not — negation particle turning the following jussive verb into a completed past denial",
+              "and not — the conjunction \"and\" fused to the same past negator",
+              "and not — coordinating conjunction plus the past-negating particle"
+            ],
+            "definition": "Claude Opus contextual analysis; unreviewed technical proof-of-concept data.",
+            "provenanceIds": [
+              "prov.machine"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lex.648-644-62f.verb",
+        "lemma": "وَلَدَ",
+        "normalized": "ولد",
+        "pos": "verb",
+        "rootRef": "root.648-644-62f",
+        "senses": [
+          {
+            "id": "lex.648-644-62f.verb.sense.machine",
+            "glosses": [
+              "beget — He fathered no offspring, jussive after the negator",
+              "was He begotten — passive, denying that He was ever born of anything"
+            ],
+            "definition": "Claude Opus contextual analysis; unreviewed technical proof-of-concept data.",
+            "provenanceIds": [
+              "prov.machine"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lex.643-627-646.verb",
+        "lemma": "كَانَ",
+        "normalized": "كان",
+        "pos": "verb",
+        "rootRef": "root.643-648-646",
+        "senses": [
+          {
+            "id": "lex.643-627-646.verb.sense.machine",
+            "glosses": [
+              "there has been — the copula \"to be\" in the jussive under the negator"
+            ],
+            "definition": "Claude Opus contextual analysis; unreviewed technical proof-of-concept data.",
+            "provenanceIds": [
+              "prov.machine"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lex.644.preposition",
+        "lemma": "لِ",
+        "normalized": "ل",
+        "pos": "preposition",
+        "senses": [
+          {
+            "id": "lex.644.preposition.sense.machine",
+            "glosses": [
+              "to Him — the preposition \"to/for\" with the pronoun referring back to God"
+            ],
+            "definition": "Claude Opus contextual analysis; unreviewed technical proof-of-concept data.",
+            "provenanceIds": [
+              "prov.machine"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lex.643-641-648.noun",
+        "lemma": "كُفُو",
+        "normalized": "كفو",
+        "pos": "noun",
+        "rootRef": "root.643-641-623",
+        "senses": [
+          {
+            "id": "lex.643-641-648.noun.sense.machine",
+            "glosses": [
+              "an equal or match — the predicate of \"to be,\" in the accusative"
+            ],
+            "definition": "Claude Opus contextual analysis; unreviewed technical proof-of-concept data.",
+            "provenanceIds": [
+              "prov.machine"
+            ]
+          }
+        ]
+      }
+    ],
+    "roots": [
+      {
+        "id": "root.642-648-644",
+        "radicals": [
+          "ق",
+          "و",
+          "ل"
+        ],
+        "display": "ق – و – ل"
+      },
+      {
+        "id": "root.623-62d-62f",
+        "radicals": [
+          "أ",
+          "ح",
+          "د"
+        ],
+        "display": "أ – ح – د"
+      },
+      {
+        "id": "root.635-645-62f",
+        "radicals": [
+          "ص",
+          "م",
+          "د"
+        ],
+        "display": "ص – م – د"
+      },
+      {
+        "id": "root.648-644-62f",
+        "radicals": [
+          "و",
+          "ل",
+          "د"
+        ],
+        "display": "و – ل – د"
+      },
+      {
+        "id": "root.643-648-646",
+        "radicals": [
+          "ك",
+          "و",
+          "ن"
+        ],
+        "display": "ك – و – ن"
+      },
+      {
+        "id": "root.643-641-623",
+        "radicals": [
+          "ك",
+          "ف",
+          "أ"
+        ],
+        "display": "ك – ف – أ"
+      }
+    ]
+  },
+  "provenance": [
+    {
+      "id": "prov.source",
+      "label": "Tanzil Project Uthmani Quran text",
+      "sourceUrl": "https://tanzil.net/docs/download",
+      "retrievedAt": "2026-08-29T00:00:00Z",
+      "license": "CC-BY-3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "attribution": "Tanzil Project",
+      "method": "imported",
+      "notes": "Arabic text and unit divisions were imported verbatim; source English was excluded from the generation input."
+    },
+    {
+      "id": "prov.machine",
+      "label": "Claude Opus translation and linguistic analysis",
+      "retrievedAt": "2026-08-29T00:00:00Z",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "machine-generated",
+      "notes": "Fresh Arabic-backed editorial translation, contextual glosses, morphology, lexemes, roots, and alignments generated by Claude Opus; unreviewed."
+    }
+  ],
+  "metadata": {
+    "status": "technical-proof-of-concept",
+    "canonicalCitation": "Surah 112 · Al-Ikhlas",
+    "unitCount": 4,
+    "wordCount": 15,
+    "model": "Claude Opus",
+    "alignmentPolicy": "Every contextual gloss is exactly token-aligned. Editorial translations include exact normalized phrase matches when safe plus conservative complete-unit fallbacks."
+  }
+}

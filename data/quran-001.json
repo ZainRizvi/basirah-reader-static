@@ -1,0 +1,2438 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "quran.001",
+  "documentType": "quran",
+  "revision": "claude-opus-fatiha-001",
+  "work": {
+    "title": "Surah 1 · Al-Fatiha",
+    "titleArabic": "سُورَةُ الفاتحة",
+    "language": "ar",
+    "identifiers": {
+      "source": "https://tanzil.net/docs/download"
+    }
+  },
+  "rights": {
+    "license": "Source: CC-BY-3.0; generated layers: CC0-1.0",
+    "attribution": "Tanzil Project",
+    "notes": "The source Arabic is reproduced verbatim under its stated terms. Claude Opus translations and analyses are unreviewed machine-generated data."
+  },
+  "structure": [
+    {
+      "id": "work.q001",
+      "type": "work",
+      "order": 1,
+      "label": "Surah 1 · Al-Fatiha"
+    },
+    {
+      "id": "section.q001.surah",
+      "type": "section",
+      "order": 1,
+      "parentId": "work.q001",
+      "label": "Surah 1 · Al-Fatiha"
+    },
+    {
+      "id": "verse.q001.1",
+      "type": "verse",
+      "order": 1,
+      "parentId": "section.q001.surah",
+      "citation": "Quran 1:1"
+    },
+    {
+      "id": "verse.q001.2",
+      "type": "verse",
+      "order": 2,
+      "parentId": "section.q001.surah",
+      "citation": "Quran 1:2"
+    },
+    {
+      "id": "verse.q001.3",
+      "type": "verse",
+      "order": 3,
+      "parentId": "section.q001.surah",
+      "citation": "Quran 1:3"
+    },
+    {
+      "id": "verse.q001.4",
+      "type": "verse",
+      "order": 4,
+      "parentId": "section.q001.surah",
+      "citation": "Quran 1:4"
+    },
+    {
+      "id": "verse.q001.5",
+      "type": "verse",
+      "order": 5,
+      "parentId": "section.q001.surah",
+      "citation": "Quran 1:5"
+    },
+    {
+      "id": "verse.q001.6",
+      "type": "verse",
+      "order": 6,
+      "parentId": "section.q001.surah",
+      "citation": "Quran 1:6"
+    },
+    {
+      "id": "verse.q001.7",
+      "type": "verse",
+      "order": 7,
+      "parentId": "section.q001.surah",
+      "citation": "Quran 1:7"
+    }
+  ],
+  "content": {
+    "source": {
+      "id": "layer.ar",
+      "language": "ar",
+      "direction": "rtl",
+      "revision": "q001-source-2026-08-29",
+      "label": "Arabic text",
+      "provenanceIds": [
+        "prov.source"
+      ]
+    },
+    "gloss": {
+      "id": "layer.en.gloss",
+      "language": "en",
+      "direction": "ltr",
+      "revision": "claude-opus-fatiha-001-gloss",
+      "label": "Claude Opus contextual word glosses",
+      "provenanceIds": [
+        "prov.machine"
+      ],
+      "metadata": {
+        "reviewStatus": "unreviewed",
+        "suitability": "technical-prototype-only"
+      },
+      "alignment": {
+        "granularity": "word",
+        "precision": "exact",
+        "relation": "translation",
+        "method": "machine",
+        "reviewStatus": "unreviewed",
+        "provenanceIds": [
+          "prov.machine"
+        ],
+        "notes": "Exact token-boundary alignment to a Claude Opus contextual gloss; linguistic content remains unreviewed."
+      }
+    },
+    "translation": {
+      "id": "layer.en.poc",
+      "language": "en",
+      "direction": "ltr",
+      "revision": "claude-opus-fatiha-001-translation",
+      "label": "Claude Opus translation (proof of concept)",
+      "provenanceIds": [
+        "prov.machine"
+      ],
+      "metadata": {
+        "reviewStatus": "unreviewed",
+        "suitability": "technical-prototype-only"
+      },
+      "fallbackAlignment": {
+        "granularity": "unit",
+        "precision": "broad",
+        "relation": "translation",
+        "method": "machine",
+        "confidence": 0.76,
+        "reviewStatus": "unreviewed",
+        "provenanceIds": [
+          "prov.machine"
+        ],
+        "notes": "Conservative complete-unit fallback for the editorial translation."
+      }
+    }
+  },
+  "units": [
+    {
+      "id": "ar.q001.1",
+      "structureNodeId": "verse.q001.1",
+      "order": 1,
+      "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ",
+      "tokens": [
+        {
+          "text": "بِسْمِ",
+          "contextualGloss": "with, or by invoking, the name of — the preposition bi- fused to the construct noun \"name\"",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.627-633-645.noun",
+          "morphology": {
+            "segments": [
+              {
+                "role": "clitic",
+                "text": "بِ",
+                "pos": "preposition",
+                "features": [
+                  "proclitic"
+                ]
+              },
+              {
+                "role": "stem",
+                "text": "سْمِ",
+                "pos": "noun",
+                "features": [
+                  "genitive"
+                ]
+              }
+            ],
+            "annotations": [
+              {
+                "id": "ar.q001.1.w1.annotation.1",
+                "type": "custom",
+                "ranges": [
+                  {
+                    "start": 2,
+                    "end": 6
+                  }
+                ],
+                "value": "The initial hamza of اِسْم elides after the attached preposition, leaving the bare stem سْم."
+              }
+            ],
+            "pos": "noun",
+            "features": [
+              "masculine",
+              "singular",
+              "genitive",
+              "construct-state"
+            ]
+          }
+        },
+        {
+          "text": "ٱللَّهِ",
+          "contextualGloss": "of God — the divine name governed by the preceding construct noun",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.627-644-644-647.proper-noun",
+          "morphology": {
+            "segments": [
+              {
+                "role": "stem",
+                "text": "ٱللَّهِ",
+                "pos": "proper noun",
+                "features": [
+                  "genitive"
+                ]
+              }
+            ],
+            "annotations": [
+              {
+                "id": "ar.q001.1.w2.annotation.1",
+                "type": "custom",
+                "ranges": [
+                  {
+                    "start": 0,
+                    "end": 7
+                  }
+                ],
+                "value": "The article is lexicalized into the divine name and is not segmented off."
+              }
+            ],
+            "pos": "proper noun",
+            "features": [
+              "definite",
+              "genitive",
+              "divine-name"
+            ]
+          }
+        },
+        {
+          "text": "ٱلرَّحْمَـٰنِ",
+          "contextualGloss": "the Most Merciful — an intensive adjective in apposition to the divine name",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.631-62d-645-646.adjective",
+          "morphology": {
+            "segments": [
+              {
+                "role": "prefix",
+                "text": "ٱل",
+                "pos": "determiner",
+                "features": [
+                  "definite-article"
+                ]
+              },
+              {
+                "role": "stem",
+                "text": "رَّحْمَـٰنِ",
+                "pos": "adjective",
+                "features": [
+                  "genitive"
+                ]
+              }
+            ],
+            "annotations": [
+              {
+                "id": "ar.q001.1.w3.root",
+                "type": "root-radical",
+                "ranges": [
+                  {
+                    "start": 2,
+                    "end": 5
+                  },
+                  {
+                    "start": 5,
+                    "end": 7
+                  },
+                  {
+                    "start": 7,
+                    "end": 9
+                  }
+                ],
+                "value": "ر ح م"
+              },
+              {
+                "id": "ar.q001.1.w3.annotation.1",
+                "type": "custom",
+                "ranges": [
+                  {
+                    "start": 0,
+                    "end": 2
+                  },
+                  {
+                    "start": 2,
+                    "end": 13
+                  }
+                ],
+                "value": "Sun-letter assimilation: the lam of the article is realized as the shadda on the following ر, which stays with the stem."
+              }
+            ],
+            "pos": "adjective",
+            "features": [
+              "definite",
+              "masculine",
+              "singular",
+              "genitive",
+              "intensive",
+              "pattern:فَعْلَان"
+            ]
+          }
+        },
+        {
+          "text": "ٱلرَّحِيمِ",
+          "contextualGloss": "the Ever Merciful — a second adjective of steady, enduring mercy",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.631-62d-64a-645.adjective",
+          "morphology": {
+            "segments": [
+              {
+                "role": "prefix",
+                "text": "ٱل",
+                "pos": "determiner",
+                "features": [
+                  "definite-article"
+                ]
+              },
+              {
+                "role": "stem",
+                "text": "رَّحِيمِ",
+                "pos": "adjective",
+                "features": [
+                  "genitive"
+                ]
+              }
+            ],
+            "annotations": [
+              {
+                "id": "ar.q001.1.w4.root",
+                "type": "root-radical",
+                "ranges": [
+                  {
+                    "start": 2,
+                    "end": 5
+                  },
+                  {
+                    "start": 5,
+                    "end": 7
+                  },
+                  {
+                    "start": 8,
+                    "end": 10
+                  }
+                ],
+                "value": "ر ح م"
+              }
+            ],
+            "pos": "adjective",
+            "features": [
+              "definite",
+              "masculine",
+              "singular",
+              "genitive",
+              "pattern:فَعِيل"
+            ]
+          }
+        }
+      ],
+      "glossUnitId": "en.gloss.q001.1",
+      "translation": {
+        "id": "en.poc.q001.1",
+        "text": "In the name of God, the Most Merciful, the Ever Merciful."
+      }
+    },
+    {
+      "id": "ar.q001.2",
+      "structureNodeId": "verse.q001.2",
+      "order": 2,
+      "arabic": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَـٰلَمِينَ",
+      "tokens": [
+        {
+          "text": "ٱلْحَمْدُ",
+          "contextualGloss": "the praise — subject of a nominal clause, definite and so all-encompassing",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.62d-645-62f.noun",
+          "morphology": {
+            "segments": [
+              {
+                "role": "prefix",
+                "text": "ٱلْ",
+                "pos": "determiner",
+                "features": [
+                  "definite-article"
+                ]
+              },
+              {
+                "role": "stem",
+                "text": "حَمْدُ",
+                "pos": "noun",
+                "features": [
+                  "nominative"
+                ]
+              }
+            ],
+            "annotations": [
+              {
+                "id": "ar.q001.2.w1.root",
+                "type": "root-radical",
+                "ranges": [
+                  {
+                    "start": 3,
+                    "end": 5
+                  },
+                  {
+                    "start": 5,
+                    "end": 7
+                  },
+                  {
+                    "start": 7,
+                    "end": 9
+                  }
+                ],
+                "value": "ح م د"
+              }
+            ],
+            "pos": "noun",
+            "features": [
+              "definite",
+              "masculine",
+              "singular",
+              "nominative",
+              "verbal-noun"
+            ]
+          }
+        },
+        {
+          "text": "لِلَّهِ",
+          "contextualGloss": "belongs to God — the preposition li- expressing rightful possession, attached to the divine name",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.627-644-644-647.proper-noun",
+          "morphology": {
+            "segments": [
+              {
+                "role": "clitic",
+                "text": "لِ",
+                "pos": "preposition",
+                "features": [
+                  "proclitic"
+                ]
+              },
+              {
+                "role": "stem",
+                "text": "لَّهِ",
+                "pos": "proper noun",
+                "features": [
+                  "genitive"
+                ]
+              }
+            ],
+            "annotations": [
+              {
+                "id": "ar.q001.2.w2.annotation.1",
+                "type": "custom",
+                "ranges": [
+                  {
+                    "start": 2,
+                    "end": 7
+                  }
+                ],
+                "value": "The alif of the divine name elides after the preposition; the remaining surface form is kept whole as the divine name."
+              }
+            ],
+            "pos": "proper noun",
+            "features": [
+              "definite",
+              "genitive",
+              "divine-name"
+            ]
+          }
+        },
+        {
+          "text": "رَبِّ",
+          "contextualGloss": "Lord, Sustainer — an appositive to God, standing as the first term of a construct phrase",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.631-628.noun",
+          "morphology": {
+            "segments": [
+              {
+                "role": "stem",
+                "text": "رَبِّ",
+                "pos": "noun",
+                "features": [
+                  "genitive"
+                ]
+              }
+            ],
+            "pos": "noun",
+            "features": [
+              "masculine",
+              "singular",
+              "genitive",
+              "construct-state"
+            ]
+          }
+        },
+        {
+          "text": "ٱلْعَـٰلَمِينَ",
+          "contextualGloss": "of all the worlds — every created realm and community",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.639-627-644-645.noun",
+          "morphology": {
+            "segments": [
+              {
+                "role": "prefix",
+                "text": "ٱلْ",
+                "pos": "determiner",
+                "features": [
+                  "definite-article"
+                ]
+              },
+              {
+                "role": "stem",
+                "text": "عَـٰلَمِ",
+                "pos": "noun"
+              },
+              {
+                "role": "suffix",
+                "text": "ينَ",
+                "features": [
+                  "masculine",
+                  "plural",
+                  "genitive"
+                ]
+              }
+            ],
+            "annotations": [
+              {
+                "id": "ar.q001.2.w4.root",
+                "type": "root-radical",
+                "ranges": [
+                  {
+                    "start": 3,
+                    "end": 5
+                  },
+                  {
+                    "start": 7,
+                    "end": 9
+                  },
+                  {
+                    "start": 9,
+                    "end": 11
+                  }
+                ],
+                "value": "ع ل م"
+              }
+            ],
+            "pos": "noun",
+            "features": [
+              "definite",
+              "masculine",
+              "plural",
+              "genitive",
+              "sound-masculine-plural"
+            ]
+          }
+        }
+      ],
+      "glossUnitId": "en.gloss.q001.2",
+      "translation": {
+        "id": "en.poc.q001.2",
+        "text": "All praise belongs to God, Lord of all the worlds,"
+      }
+    },
+    {
+      "id": "ar.q001.3",
+      "structureNodeId": "verse.q001.3",
+      "order": 3,
+      "arabic": "ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ",
+      "tokens": [
+        {
+          "text": "ٱلرَّحْمَـٰنِ",
+          "contextualGloss": "the Most Merciful — continuing the description of the Lord named in the previous verse",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.631-62d-645-646.adjective",
+          "morphology": {
+            "segments": [
+              {
+                "role": "prefix",
+                "text": "ٱل",
+                "pos": "determiner",
+                "features": [
+                  "definite-article"
+                ]
+              },
+              {
+                "role": "stem",
+                "text": "رَّحْمَـٰنِ",
+                "pos": "adjective",
+                "features": [
+                  "genitive"
+                ]
+              }
+            ],
+            "annotations": [
+              {
+                "id": "ar.q001.3.w1.root",
+                "type": "root-radical",
+                "ranges": [
+                  {
+                    "start": 2,
+                    "end": 5
+                  },
+                  {
+                    "start": 5,
+                    "end": 7
+                  },
+                  {
+                    "start": 7,
+                    "end": 9
+                  }
+                ],
+                "value": "ر ح م"
+              }
+            ],
+            "pos": "adjective",
+            "features": [
+              "definite",
+              "masculine",
+              "singular",
+              "genitive",
+              "intensive",
+              "pattern:فَعْلَان"
+            ]
+          }
+        },
+        {
+          "text": "ٱلرَّحِيمِ",
+          "contextualGloss": "the Ever Merciful — mercy sustained toward its recipients",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.631-62d-64a-645.adjective",
+          "morphology": {
+            "segments": [
+              {
+                "role": "prefix",
+                "text": "ٱل",
+                "pos": "determiner",
+                "features": [
+                  "definite-article"
+                ]
+              },
+              {
+                "role": "stem",
+                "text": "رَّحِيمِ",
+                "pos": "adjective",
+                "features": [
+                  "genitive"
+                ]
+              }
+            ],
+            "annotations": [
+              {
+                "id": "ar.q001.3.w2.root",
+                "type": "root-radical",
+                "ranges": [
+                  {
+                    "start": 2,
+                    "end": 5
+                  },
+                  {
+                    "start": 5,
+                    "end": 7
+                  },
+                  {
+                    "start": 8,
+                    "end": 10
+                  }
+                ],
+                "value": "ر ح م"
+              }
+            ],
+            "pos": "adjective",
+            "features": [
+              "definite",
+              "masculine",
+              "singular",
+              "genitive",
+              "pattern:فَعِيل"
+            ]
+          }
+        }
+      ],
+      "glossUnitId": "en.gloss.q001.3",
+      "translation": {
+        "id": "en.poc.q001.3",
+        "text": "the Most Merciful, the Ever Merciful,"
+      }
+    },
+    {
+      "id": "ar.q001.4",
+      "structureNodeId": "verse.q001.4",
+      "order": 4,
+      "arabic": "مَـٰلِكِ يَوْمِ ٱلدِّينِ",
+      "tokens": [
+        {
+          "text": "مَـٰلِكِ",
+          "contextualGloss": "Master, the one who holds sovereign possession — heading a construct chain",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.645-627-644-643.noun",
+          "morphology": {
+            "segments": [
+              {
+                "role": "stem",
+                "text": "مَـٰلِكِ",
+                "pos": "noun",
+                "features": [
+                  "genitive"
+                ]
+              }
+            ],
+            "annotations": [
+              {
+                "id": "ar.q001.4.w1.root",
+                "type": "root-radical",
+                "ranges": [
+                  {
+                    "start": 0,
+                    "end": 2
+                  },
+                  {
+                    "start": 4,
+                    "end": 6
+                  },
+                  {
+                    "start": 6,
+                    "end": 8
+                  }
+                ],
+                "value": "م ل ك"
+              }
+            ],
+            "pos": "noun",
+            "features": [
+              "masculine",
+              "singular",
+              "genitive",
+              "active-participle",
+              "verb-form:I",
+              "construct-state",
+              "pattern:فَاعِل"
+            ]
+          }
+        },
+        {
+          "text": "يَوْمِ",
+          "contextualGloss": "of the day — the second term of the chain and itself in construct with what follows",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.64a-648-645.noun",
+          "morphology": {
+            "segments": [
+              {
+                "role": "stem",
+                "text": "يَوْمِ",
+                "pos": "noun",
+                "features": [
+                  "genitive"
+                ]
+              }
+            ],
+            "annotations": [
+              {
+                "id": "ar.q001.4.w2.root",
+                "type": "root-radical",
+                "ranges": [
+                  {
+                    "start": 0,
+                    "end": 2
+                  },
+                  {
+                    "start": 2,
+                    "end": 4
+                  },
+                  {
+                    "start": 4,
+                    "end": 6
+                  }
+                ],
+                "value": "ي و م"
+              }
+            ],
+            "pos": "noun",
+            "features": [
+              "masculine",
+              "singular",
+              "genitive",
+              "construct-state"
+            ]
+          }
+        },
+        {
+          "text": "ٱلدِّينِ",
+          "contextualGloss": "of the reckoning — the judgment on which deeds are requited",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.62f-64a-646.noun",
+          "morphology": {
+            "segments": [
+              {
+                "role": "prefix",
+                "text": "ٱل",
+                "pos": "determiner",
+                "features": [
+                  "definite-article"
+                ]
+              },
+              {
+                "role": "stem",
+                "text": "دِّينِ",
+                "pos": "noun",
+                "features": [
+                  "genitive"
+                ]
+              }
+            ],
+            "annotations": [
+              {
+                "id": "ar.q001.4.w3.root",
+                "type": "root-radical",
+                "ranges": [
+                  {
+                    "start": 2,
+                    "end": 5
+                  },
+                  {
+                    "start": 5,
+                    "end": 6
+                  },
+                  {
+                    "start": 6,
+                    "end": 8
+                  }
+                ],
+                "value": "د ي ن"
+              },
+              {
+                "id": "ar.q001.4.w3.annotation.1",
+                "type": "custom",
+                "ranges": [
+                  {
+                    "start": 0,
+                    "end": 2
+                  },
+                  {
+                    "start": 2,
+                    "end": 8
+                  }
+                ],
+                "value": "Sun-letter assimilation: the shadda on د carries the assimilated lam of the article."
+              }
+            ],
+            "pos": "noun",
+            "features": [
+              "definite",
+              "masculine",
+              "singular",
+              "genitive"
+            ]
+          }
+        }
+      ],
+      "glossUnitId": "en.gloss.q001.4",
+      "translation": {
+        "id": "en.poc.q001.4",
+        "text": "Master of the Day of Judgment."
+      }
+    },
+    {
+      "id": "ar.q001.5",
+      "structureNodeId": "verse.q001.5",
+      "order": 5,
+      "arabic": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+      "tokens": [
+        {
+          "text": "إِيَّاكَ",
+          "contextualGloss": "You alone — a fronted independent object pronoun, placed first for exclusivity",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.627-64a-627.pronoun",
+          "morphology": {
+            "segments": [
+              {
+                "role": "stem",
+                "text": "إِيَّا",
+                "pos": "pronoun",
+                "features": [
+                  "object-pronoun-base"
+                ]
+              },
+              {
+                "role": "suffix",
+                "text": "كَ",
+                "pos": "pronoun",
+                "features": [
+                  "second-person",
+                  "masculine",
+                  "singular"
+                ]
+              }
+            ],
+            "pos": "pronoun",
+            "features": [
+              "second-person",
+              "masculine",
+              "singular",
+              "accusative",
+              "independent-object-pronoun"
+            ]
+          }
+        },
+        {
+          "text": "نَعْبُدُ",
+          "contextualGloss": "we worship, we serve in devotion",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.639-628-62f.verb",
+          "morphology": {
+            "segments": [
+              {
+                "role": "prefix",
+                "text": "نَ",
+                "features": [
+                  "first-person",
+                  "plural",
+                  "imperfect-subject-prefix"
+                ]
+              },
+              {
+                "role": "stem",
+                "text": "عْبُدُ",
+                "pos": "verb",
+                "features": [
+                  "indicative"
+                ]
+              }
+            ],
+            "annotations": [
+              {
+                "id": "ar.q001.5.w2.root",
+                "type": "root-radical",
+                "ranges": [
+                  {
+                    "start": 2,
+                    "end": 4
+                  },
+                  {
+                    "start": 4,
+                    "end": 6
+                  },
+                  {
+                    "start": 6,
+                    "end": 8
+                  }
+                ],
+                "value": "ع ب د"
+              },
+              {
+                "id": "ar.q001.5.w2.annotation.1",
+                "type": "custom",
+                "ranges": [
+                  {
+                    "start": 2,
+                    "end": 8
+                  }
+                ],
+                "value": "The final indicative ḍamma remains attached to its base letter rather than forming its own segment."
+              }
+            ],
+            "pos": "verb",
+            "features": [
+              "imperfect",
+              "first-person",
+              "plural",
+              "active",
+              "indicative",
+              "verb-form:I"
+            ]
+          }
+        },
+        {
+          "text": "وَإِيَّاكَ",
+          "contextualGloss": "and You alone — the conjunction wa- joined to the same fronted pronoun",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.627-64a-627.pronoun",
+          "morphology": {
+            "segments": [
+              {
+                "role": "clitic",
+                "text": "وَ",
+                "pos": "conjunction",
+                "features": [
+                  "proclitic"
+                ]
+              },
+              {
+                "role": "stem",
+                "text": "إِيَّا",
+                "pos": "pronoun",
+                "features": [
+                  "object-pronoun-base"
+                ]
+              },
+              {
+                "role": "suffix",
+                "text": "كَ",
+                "pos": "pronoun",
+                "features": [
+                  "second-person",
+                  "masculine",
+                  "singular"
+                ]
+              }
+            ],
+            "pos": "pronoun",
+            "features": [
+              "second-person",
+              "masculine",
+              "singular",
+              "accusative",
+              "independent-object-pronoun"
+            ]
+          }
+        },
+        {
+          "text": "نَسْتَعِينُ",
+          "contextualGloss": "we seek help, we ask for aid",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.627-633-62a-639-627-646.verb",
+          "morphology": {
+            "segments": [
+              {
+                "role": "prefix",
+                "text": "نَ",
+                "features": [
+                  "first-person",
+                  "plural",
+                  "imperfect-subject-prefix"
+                ]
+              },
+              {
+                "role": "prefix",
+                "text": "سْتَ",
+                "features": [
+                  "form-X-augment"
+                ]
+              },
+              {
+                "role": "stem",
+                "text": "عِينُ",
+                "pos": "verb",
+                "features": [
+                  "hollow-root",
+                  "indicative"
+                ]
+              }
+            ],
+            "annotations": [
+              {
+                "id": "ar.q001.5.w4.annotation.1",
+                "type": "custom",
+                "ranges": [
+                  {
+                    "start": 0,
+                    "end": 2
+                  },
+                  {
+                    "start": 2,
+                    "end": 6
+                  }
+                ],
+                "value": "Form X seeking sense: the person prefix and the derivational sīn-tāʾ augment are kept separately learnable."
+              },
+              {
+                "id": "ar.q001.5.w4.annotation.2",
+                "type": "custom",
+                "ranges": [
+                  {
+                    "start": 6,
+                    "end": 11
+                  }
+                ],
+                "value": "Hollow root: the medial و surfaces as a long ī in the imperfect stem."
+              }
+            ],
+            "pos": "verb",
+            "features": [
+              "imperfect",
+              "first-person",
+              "plural",
+              "active",
+              "indicative",
+              "verb-form:X"
+            ]
+          }
+        }
+      ],
+      "glossUnitId": "en.gloss.q001.5",
+      "translation": {
+        "id": "en.poc.q001.5",
+        "text": "You alone we worship, and to You alone we turn for help."
+      }
+    },
+    {
+      "id": "ar.q001.6",
+      "structureNodeId": "verse.q001.6",
+      "order": 6,
+      "arabic": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+      "tokens": [
+        {
+          "text": "ٱهْدِنَا",
+          "contextualGloss": "guide us — an imperative addressed to God, with the first-person plural object attached",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.647-62f-64a.verb",
+          "morphology": {
+            "segments": [
+              {
+                "role": "prefix",
+                "text": "ٱ",
+                "features": [
+                  "imperative-connecting-hamza"
+                ]
+              },
+              {
+                "role": "stem",
+                "text": "هْدِ",
+                "pos": "verb",
+                "features": [
+                  "imperative",
+                  "defective-root"
+                ]
+              },
+              {
+                "role": "suffix",
+                "text": "نَا",
+                "pos": "pronoun",
+                "features": [
+                  "first-person",
+                  "plural",
+                  "object-pronoun"
+                ]
+              }
+            ],
+            "annotations": [
+              {
+                "id": "ar.q001.6.w1.annotation.1",
+                "type": "custom",
+                "ranges": [
+                  {
+                    "start": 1,
+                    "end": 5
+                  }
+                ],
+                "value": "Defective root: the final yāʾ is dropped in the imperative form."
+              }
+            ],
+            "pos": "verb",
+            "features": [
+              "imperative",
+              "second-person",
+              "masculine",
+              "singular",
+              "active",
+              "verb-form:I"
+            ]
+          }
+        },
+        {
+          "text": "ٱلصِّرَٰطَ",
+          "contextualGloss": "the path, the broad road — direct object of the imperative",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.635-631-627-637.noun",
+          "morphology": {
+            "segments": [
+              {
+                "role": "prefix",
+                "text": "ٱل",
+                "pos": "determiner",
+                "features": [
+                  "definite-article"
+                ]
+              },
+              {
+                "role": "stem",
+                "text": "صِّرَٰطَ",
+                "pos": "noun",
+                "features": [
+                  "accusative"
+                ]
+              }
+            ],
+            "annotations": [
+              {
+                "id": "ar.q001.6.w2.root",
+                "type": "root-radical",
+                "ranges": [
+                  {
+                    "start": 2,
+                    "end": 5
+                  },
+                  {
+                    "start": 5,
+                    "end": 8
+                  },
+                  {
+                    "start": 8,
+                    "end": 10
+                  }
+                ],
+                "value": "ص ر ط"
+              },
+              {
+                "id": "ar.q001.6.w2.annotation.1",
+                "type": "custom",
+                "ranges": [
+                  {
+                    "start": 0,
+                    "end": 2
+                  },
+                  {
+                    "start": 2,
+                    "end": 10
+                  }
+                ],
+                "value": "Sun-letter assimilation: the article's lam is realized as the shadda on ص."
+              }
+            ],
+            "pos": "noun",
+            "features": [
+              "definite",
+              "masculine",
+              "singular",
+              "accusative"
+            ]
+          }
+        },
+        {
+          "text": "ٱلْمُسْتَقِيمَ",
+          "contextualGloss": "the straight, unswerving one — an adjective agreeing with the path",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.645-633-62a-642-64a-645.adjective",
+          "morphology": {
+            "segments": [
+              {
+                "role": "prefix",
+                "text": "ٱلْ",
+                "pos": "determiner",
+                "features": [
+                  "definite-article"
+                ]
+              },
+              {
+                "role": "prefix",
+                "text": "مُ",
+                "features": [
+                  "participle-prefix"
+                ]
+              },
+              {
+                "role": "prefix",
+                "text": "سْتَ",
+                "features": [
+                  "form-X-augment"
+                ]
+              },
+              {
+                "role": "stem",
+                "text": "قِيمَ",
+                "features": [
+                  "hollow-root",
+                  "accusative"
+                ]
+              }
+            ],
+            "annotations": [
+              {
+                "id": "ar.q001.6.w3.annotation.1",
+                "type": "custom",
+                "ranges": [
+                  {
+                    "start": 3,
+                    "end": 5
+                  },
+                  {
+                    "start": 5,
+                    "end": 9
+                  }
+                ],
+                "value": "Form X active participle: the participial mīm and the sīn-tāʾ augment are derivational, not clitics."
+              },
+              {
+                "id": "ar.q001.6.w3.annotation.2",
+                "type": "custom",
+                "ranges": [
+                  {
+                    "start": 9,
+                    "end": 14
+                  }
+                ],
+                "value": "The final accusative fatḥa stays with its base letter."
+              }
+            ],
+            "pos": "adjective",
+            "features": [
+              "definite",
+              "masculine",
+              "singular",
+              "accusative",
+              "active-participle",
+              "verb-form:X",
+              "pattern:مُسْتَفْعِل"
+            ]
+          }
+        }
+      ],
+      "glossUnitId": "en.gloss.q001.6",
+      "translation": {
+        "id": "en.poc.q001.6",
+        "text": "Guide us along the straight path,"
+      }
+    },
+    {
+      "id": "ar.q001.7",
+      "structureNodeId": "verse.q001.7",
+      "order": 7,
+      "arabic": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+      "tokens": [
+        {
+          "text": "صِرَٰطَ",
+          "contextualGloss": "the path of — repeated in construct, specifying whose path is meant",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.635-631-627-637.noun",
+          "morphology": {
+            "segments": [
+              {
+                "role": "stem",
+                "text": "صِرَٰطَ",
+                "pos": "noun",
+                "features": [
+                  "accusative"
+                ]
+              }
+            ],
+            "annotations": [
+              {
+                "id": "ar.q001.7.w1.root",
+                "type": "root-radical",
+                "ranges": [
+                  {
+                    "start": 0,
+                    "end": 2
+                  },
+                  {
+                    "start": 2,
+                    "end": 5
+                  },
+                  {
+                    "start": 5,
+                    "end": 7
+                  }
+                ],
+                "value": "ص ر ط"
+              }
+            ],
+            "pos": "noun",
+            "features": [
+              "masculine",
+              "singular",
+              "accusative",
+              "construct-state"
+            ]
+          }
+        },
+        {
+          "text": "ٱلَّذِينَ",
+          "contextualGloss": "those who — the masculine plural relative pronoun introducing the following clause",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.627-644-630-64a.relative-pronoun",
+          "morphology": {
+            "segments": [
+              {
+                "role": "stem",
+                "text": "ٱلَّذِ",
+                "pos": "relative pronoun"
+              },
+              {
+                "role": "suffix",
+                "text": "ينَ",
+                "pos": "pronoun-ending",
+                "features": [
+                  "masculine",
+                  "plural"
+                ]
+              }
+            ],
+            "annotations": [
+              {
+                "id": "ar.q001.7.w2.annotation.1",
+                "type": "custom",
+                "ranges": [
+                  {
+                    "start": 0,
+                    "end": 6
+                  },
+                  {
+                    "start": 6,
+                    "end": 9
+                  }
+                ],
+                "value": "The initial alif-lam is lexicalized within the relative-pronoun stem; the visible ending marks its masculine plural form."
+              }
+            ],
+            "pos": "relative pronoun",
+            "features": [
+              "masculine",
+              "plural",
+              "definite"
+            ]
+          }
+        },
+        {
+          "text": "أَنْعَمْتَ",
+          "contextualGloss": "You have bestowed favor — a Form IV verb addressed to God",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.627-646-639-645.verb",
+          "morphology": {
+            "segments": [
+              {
+                "role": "prefix",
+                "text": "أَ",
+                "features": [
+                  "form-IV-augment"
+                ]
+              },
+              {
+                "role": "stem",
+                "text": "نْعَمْ",
+                "pos": "verb",
+                "features": [
+                  "perfect"
+                ]
+              },
+              {
+                "role": "suffix",
+                "text": "تَ",
+                "features": [
+                  "second-person",
+                  "masculine",
+                  "singular",
+                  "perfect-subject-suffix"
+                ]
+              }
+            ],
+            "annotations": [
+              {
+                "id": "ar.q001.7.w3.root",
+                "type": "root-radical",
+                "ranges": [
+                  {
+                    "start": 2,
+                    "end": 4
+                  },
+                  {
+                    "start": 4,
+                    "end": 6
+                  },
+                  {
+                    "start": 6,
+                    "end": 8
+                  }
+                ],
+                "value": "ن ع م"
+              },
+              {
+                "id": "ar.q001.7.w3.annotation.1",
+                "type": "custom",
+                "ranges": [
+                  {
+                    "start": 0,
+                    "end": 2
+                  }
+                ],
+                "value": "The initial hamza is the Form IV causative augment, not a person prefix."
+              }
+            ],
+            "pos": "verb",
+            "features": [
+              "perfect",
+              "second-person",
+              "masculine",
+              "singular",
+              "active",
+              "verb-form:IV"
+            ]
+          }
+        },
+        {
+          "text": "عَلَيْهِمْ",
+          "contextualGloss": "upon them — the recipients of that favor",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.639-644-64a.preposition",
+          "morphology": {
+            "segments": [
+              {
+                "role": "stem",
+                "text": "عَلَيْ",
+                "pos": "preposition"
+              },
+              {
+                "role": "suffix",
+                "text": "هِمْ",
+                "pos": "pronoun",
+                "features": [
+                  "third-person",
+                  "masculine",
+                  "plural",
+                  "genitive",
+                  "object-pronoun"
+                ]
+              }
+            ],
+            "annotations": [
+              {
+                "id": "ar.q001.7.w4.annotation.1",
+                "type": "custom",
+                "ranges": [
+                  {
+                    "start": 0,
+                    "end": 6
+                  }
+                ],
+                "value": "The final alif of عَلَىٰ reverts to yāʾ before an attached pronoun."
+              }
+            ],
+            "pos": "preposition",
+            "features": [
+              "third-person",
+              "masculine",
+              "plural"
+            ]
+          }
+        },
+        {
+          "text": "غَيْرِ",
+          "contextualGloss": "not, other than — excluding the group described next",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.63a-64a-631.noun",
+          "morphology": {
+            "segments": [
+              {
+                "role": "stem",
+                "text": "غَيْرِ",
+                "pos": "noun",
+                "features": [
+                  "genitive"
+                ]
+              }
+            ],
+            "annotations": [
+              {
+                "id": "ar.q001.7.w5.root",
+                "type": "root-radical",
+                "ranges": [
+                  {
+                    "start": 0,
+                    "end": 2
+                  },
+                  {
+                    "start": 2,
+                    "end": 4
+                  },
+                  {
+                    "start": 4,
+                    "end": 6
+                  }
+                ],
+                "value": "غ ي ر"
+              }
+            ],
+            "pos": "noun",
+            "features": [
+              "masculine",
+              "singular",
+              "genitive",
+              "construct-state",
+              "exceptive"
+            ]
+          }
+        },
+        {
+          "text": "ٱلْمَغْضُوبِ",
+          "contextualGloss": "those brought under anger — a passive participle left agentless",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.645-63a-636-648-628.noun",
+          "morphology": {
+            "segments": [
+              {
+                "role": "prefix",
+                "text": "ٱلْ",
+                "pos": "determiner",
+                "features": [
+                  "definite-article"
+                ]
+              },
+              {
+                "role": "prefix",
+                "text": "مَ",
+                "features": [
+                  "participle-prefix"
+                ]
+              },
+              {
+                "role": "stem",
+                "text": "غْضُوبِ",
+                "features": [
+                  "passive-participle",
+                  "genitive"
+                ]
+              }
+            ],
+            "annotations": [
+              {
+                "id": "ar.q001.7.w6.root",
+                "type": "root-radical",
+                "ranges": [
+                  {
+                    "start": 5,
+                    "end": 7
+                  },
+                  {
+                    "start": 7,
+                    "end": 9
+                  },
+                  {
+                    "start": 10,
+                    "end": 12
+                  }
+                ],
+                "value": "غ ض ب"
+              },
+              {
+                "id": "ar.q001.7.w6.annotation.1",
+                "type": "custom",
+                "ranges": [
+                  {
+                    "start": 3,
+                    "end": 5
+                  },
+                  {
+                    "start": 5,
+                    "end": 12
+                  }
+                ],
+                "value": "Passive participle of the مَفْعُول pattern; the participial mīm is derivational."
+              }
+            ],
+            "pos": "noun",
+            "features": [
+              "definite",
+              "masculine",
+              "genitive",
+              "passive-participle",
+              "verb-form:I",
+              "pattern:مَفْعُول"
+            ]
+          }
+        },
+        {
+          "text": "عَلَيْهِمْ",
+          "contextualGloss": "upon them — completing the passive participle by naming those the anger falls on",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.639-644-64a.preposition",
+          "morphology": {
+            "segments": [
+              {
+                "role": "stem",
+                "text": "عَلَيْ",
+                "pos": "preposition"
+              },
+              {
+                "role": "suffix",
+                "text": "هِمْ",
+                "pos": "pronoun",
+                "features": [
+                  "third-person",
+                  "masculine",
+                  "plural",
+                  "genitive",
+                  "object-pronoun"
+                ]
+              }
+            ],
+            "pos": "preposition",
+            "features": [
+              "third-person",
+              "masculine",
+              "plural"
+            ]
+          }
+        },
+        {
+          "text": "وَلَا",
+          "contextualGloss": "and not — the conjunction with the negative particle, extending the exclusion",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.644-627.particle",
+          "morphology": {
+            "segments": [
+              {
+                "role": "clitic",
+                "text": "وَ",
+                "pos": "conjunction",
+                "features": [
+                  "proclitic"
+                ]
+              },
+              {
+                "role": "stem",
+                "text": "لَا",
+                "pos": "particle",
+                "features": [
+                  "negation"
+                ]
+              }
+            ],
+            "pos": "particle",
+            "features": [
+              "negation"
+            ]
+          }
+        },
+        {
+          "text": "ٱلضَّآلِّينَ",
+          "contextualGloss": "those who stray, who have lost the way",
+          "glossConfidence": 0.78,
+          "lexemeRef": "lex.636-627-644.noun",
+          "morphology": {
+            "segments": [
+              {
+                "role": "prefix",
+                "text": "ٱل",
+                "pos": "determiner",
+                "features": [
+                  "definite-article"
+                ]
+              },
+              {
+                "role": "stem",
+                "text": "ضَّآلِّ",
+                "features": [
+                  "active-participle",
+                  "geminate-root"
+                ]
+              },
+              {
+                "role": "suffix",
+                "text": "ينَ",
+                "features": [
+                  "masculine",
+                  "plural",
+                  "genitive"
+                ]
+              }
+            ],
+            "annotations": [
+              {
+                "id": "ar.q001.7.w9.annotation.1",
+                "type": "custom",
+                "ranges": [
+                  {
+                    "start": 0,
+                    "end": 2
+                  },
+                  {
+                    "start": 2,
+                    "end": 10
+                  }
+                ],
+                "value": "Sun-letter assimilation: the article's lam is realized as the shadda on ض."
+              },
+              {
+                "id": "ar.q001.7.w9.annotation.2",
+                "type": "custom",
+                "ranges": [
+                  {
+                    "start": 2,
+                    "end": 10
+                  }
+                ],
+                "value": "Geminate root: the doubled lām is written with a shadda and the preceding alif carries a madda."
+              }
+            ],
+            "pos": "noun",
+            "features": [
+              "definite",
+              "masculine",
+              "plural",
+              "genitive",
+              "active-participle",
+              "verb-form:I",
+              "sound-masculine-plural",
+              "pattern:فَاعِل"
+            ]
+          }
+        }
+      ],
+      "glossUnitId": "en.gloss.q001.7",
+      "translation": {
+        "id": "en.poc.q001.7",
+        "text": "the path of those You have blessed — not of those upon whom anger has fallen, nor of those who went astray."
+      }
+    }
+  ],
+  "lexicon": {
+    "lexemes": [
+      {
+        "id": "lex.627-633-645.noun",
+        "lemma": "اِسْم",
+        "normalized": "اسم",
+        "pos": "noun",
+        "rootRef": "root.633-645-648",
+        "senses": [
+          {
+            "id": "lex.627-633-645.noun.sense.machine",
+            "glosses": [
+              "with, or by invoking, the name of — the preposition bi- fused to the construct noun \"name\""
+            ],
+            "definition": "Claude Opus contextual analysis; unreviewed technical proof-of-concept data.",
+            "provenanceIds": [
+              "prov.machine"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lex.627-644-644-647.proper-noun",
+        "lemma": "ٱللَّه",
+        "normalized": "الله",
+        "pos": "proper noun",
+        "senses": [
+          {
+            "id": "lex.627-644-644-647.proper-noun.sense.machine",
+            "glosses": [
+              "of God — the divine name governed by the preceding construct noun",
+              "belongs to God — the preposition li- expressing rightful possession, attached to the divine name"
+            ],
+            "definition": "Claude Opus contextual analysis; unreviewed technical proof-of-concept data.",
+            "provenanceIds": [
+              "prov.machine"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lex.631-62d-645-646.adjective",
+        "lemma": "رَحْمَـٰن",
+        "normalized": "رحمن",
+        "pos": "adjective",
+        "rootRef": "root.631-62d-645",
+        "senses": [
+          {
+            "id": "lex.631-62d-645-646.adjective.sense.machine",
+            "glosses": [
+              "the Most Merciful — an intensive adjective in apposition to the divine name",
+              "the Most Merciful — continuing the description of the Lord named in the previous verse"
+            ],
+            "definition": "Claude Opus contextual analysis; unreviewed technical proof-of-concept data.",
+            "provenanceIds": [
+              "prov.machine"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lex.631-62d-64a-645.adjective",
+        "lemma": "رَحِيم",
+        "normalized": "رحيم",
+        "pos": "adjective",
+        "rootRef": "root.631-62d-645",
+        "senses": [
+          {
+            "id": "lex.631-62d-64a-645.adjective.sense.machine",
+            "glosses": [
+              "the Ever Merciful — a second adjective of steady, enduring mercy",
+              "the Ever Merciful — mercy sustained toward its recipients"
+            ],
+            "definition": "Claude Opus contextual analysis; unreviewed technical proof-of-concept data.",
+            "provenanceIds": [
+              "prov.machine"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lex.62d-645-62f.noun",
+        "lemma": "حَمْد",
+        "normalized": "حمد",
+        "pos": "noun",
+        "rootRef": "root.62d-645-62f",
+        "senses": [
+          {
+            "id": "lex.62d-645-62f.noun.sense.machine",
+            "glosses": [
+              "the praise — subject of a nominal clause, definite and so all-encompassing"
+            ],
+            "definition": "Claude Opus contextual analysis; unreviewed technical proof-of-concept data.",
+            "provenanceIds": [
+              "prov.machine"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lex.631-628.noun",
+        "lemma": "رَبّ",
+        "normalized": "رب",
+        "pos": "noun",
+        "rootRef": "root.631-628-628",
+        "senses": [
+          {
+            "id": "lex.631-628.noun.sense.machine",
+            "glosses": [
+              "Lord, Sustainer — an appositive to God, standing as the first term of a construct phrase"
+            ],
+            "definition": "Claude Opus contextual analysis; unreviewed technical proof-of-concept data.",
+            "provenanceIds": [
+              "prov.machine"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lex.639-627-644-645.noun",
+        "lemma": "عَالَم",
+        "normalized": "عالم",
+        "pos": "noun",
+        "rootRef": "root.639-644-645",
+        "senses": [
+          {
+            "id": "lex.639-627-644-645.noun.sense.machine",
+            "glosses": [
+              "of all the worlds — every created realm and community"
+            ],
+            "definition": "Claude Opus contextual analysis; unreviewed technical proof-of-concept data.",
+            "provenanceIds": [
+              "prov.machine"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lex.645-627-644-643.noun",
+        "lemma": "مَالِك",
+        "normalized": "مالك",
+        "pos": "noun",
+        "rootRef": "root.645-644-643",
+        "senses": [
+          {
+            "id": "lex.645-627-644-643.noun.sense.machine",
+            "glosses": [
+              "Master, the one who holds sovereign possession — heading a construct chain"
+            ],
+            "definition": "Claude Opus contextual analysis; unreviewed technical proof-of-concept data.",
+            "provenanceIds": [
+              "prov.machine"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lex.64a-648-645.noun",
+        "lemma": "يَوْم",
+        "normalized": "يوم",
+        "pos": "noun",
+        "rootRef": "root.64a-648-645",
+        "senses": [
+          {
+            "id": "lex.64a-648-645.noun.sense.machine",
+            "glosses": [
+              "of the day — the second term of the chain and itself in construct with what follows"
+            ],
+            "definition": "Claude Opus contextual analysis; unreviewed technical proof-of-concept data.",
+            "provenanceIds": [
+              "prov.machine"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lex.62f-64a-646.noun",
+        "lemma": "دِين",
+        "normalized": "دين",
+        "pos": "noun",
+        "rootRef": "root.62f-64a-646",
+        "senses": [
+          {
+            "id": "lex.62f-64a-646.noun.sense.machine",
+            "glosses": [
+              "of the reckoning — the judgment on which deeds are requited"
+            ],
+            "definition": "Claude Opus contextual analysis; unreviewed technical proof-of-concept data.",
+            "provenanceIds": [
+              "prov.machine"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lex.627-64a-627.pronoun",
+        "lemma": "إِيَّا",
+        "normalized": "ايا",
+        "pos": "pronoun",
+        "senses": [
+          {
+            "id": "lex.627-64a-627.pronoun.sense.machine",
+            "glosses": [
+              "You alone — a fronted independent object pronoun, placed first for exclusivity",
+              "and You alone — the conjunction wa- joined to the same fronted pronoun"
+            ],
+            "definition": "Claude Opus contextual analysis; unreviewed technical proof-of-concept data.",
+            "provenanceIds": [
+              "prov.machine"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lex.639-628-62f.verb",
+        "lemma": "عَبَدَ",
+        "normalized": "عبد",
+        "pos": "verb",
+        "rootRef": "root.639-628-62f",
+        "senses": [
+          {
+            "id": "lex.639-628-62f.verb.sense.machine",
+            "glosses": [
+              "we worship, we serve in devotion"
+            ],
+            "definition": "Claude Opus contextual analysis; unreviewed technical proof-of-concept data.",
+            "provenanceIds": [
+              "prov.machine"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lex.627-633-62a-639-627-646.verb",
+        "lemma": "اِسْتَعَانَ",
+        "normalized": "استعان",
+        "pos": "verb",
+        "rootRef": "root.639-648-646",
+        "senses": [
+          {
+            "id": "lex.627-633-62a-639-627-646.verb.sense.machine",
+            "glosses": [
+              "we seek help, we ask for aid"
+            ],
+            "definition": "Claude Opus contextual analysis; unreviewed technical proof-of-concept data.",
+            "provenanceIds": [
+              "prov.machine"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lex.647-62f-64a.verb",
+        "lemma": "هَدَىٰ",
+        "normalized": "هدي",
+        "pos": "verb",
+        "rootRef": "root.647-62f-64a",
+        "senses": [
+          {
+            "id": "lex.647-62f-64a.verb.sense.machine",
+            "glosses": [
+              "guide us — an imperative addressed to God, with the first-person plural object attached"
+            ],
+            "definition": "Claude Opus contextual analysis; unreviewed technical proof-of-concept data.",
+            "provenanceIds": [
+              "prov.machine"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lex.635-631-627-637.noun",
+        "lemma": "صِرَاط",
+        "normalized": "صراط",
+        "pos": "noun",
+        "rootRef": "root.635-631-637",
+        "senses": [
+          {
+            "id": "lex.635-631-627-637.noun.sense.machine",
+            "glosses": [
+              "the path, the broad road — direct object of the imperative",
+              "the path of — repeated in construct, specifying whose path is meant"
+            ],
+            "definition": "Claude Opus contextual analysis; unreviewed technical proof-of-concept data.",
+            "provenanceIds": [
+              "prov.machine"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lex.645-633-62a-642-64a-645.adjective",
+        "lemma": "مُسْتَقِيم",
+        "normalized": "مستقيم",
+        "pos": "adjective",
+        "rootRef": "root.642-648-645",
+        "senses": [
+          {
+            "id": "lex.645-633-62a-642-64a-645.adjective.sense.machine",
+            "glosses": [
+              "the straight, unswerving one — an adjective agreeing with the path"
+            ],
+            "definition": "Claude Opus contextual analysis; unreviewed technical proof-of-concept data.",
+            "provenanceIds": [
+              "prov.machine"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lex.627-644-630-64a.relative-pronoun",
+        "lemma": "ٱلَّذِي",
+        "normalized": "الذي",
+        "pos": "relative pronoun",
+        "senses": [
+          {
+            "id": "lex.627-644-630-64a.relative-pronoun.sense.machine",
+            "glosses": [
+              "those who — the masculine plural relative pronoun introducing the following clause"
+            ],
+            "definition": "Claude Opus contextual analysis; unreviewed technical proof-of-concept data.",
+            "provenanceIds": [
+              "prov.machine"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lex.627-646-639-645.verb",
+        "lemma": "أَنْعَمَ",
+        "normalized": "انعم",
+        "pos": "verb",
+        "rootRef": "root.646-639-645",
+        "senses": [
+          {
+            "id": "lex.627-646-639-645.verb.sense.machine",
+            "glosses": [
+              "You have bestowed favor — a Form IV verb addressed to God"
+            ],
+            "definition": "Claude Opus contextual analysis; unreviewed technical proof-of-concept data.",
+            "provenanceIds": [
+              "prov.machine"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lex.639-644-64a.preposition",
+        "lemma": "عَلَىٰ",
+        "normalized": "علي",
+        "pos": "preposition",
+        "senses": [
+          {
+            "id": "lex.639-644-64a.preposition.sense.machine",
+            "glosses": [
+              "upon them — the recipients of that favor",
+              "upon them — completing the passive participle by naming those the anger falls on"
+            ],
+            "definition": "Claude Opus contextual analysis; unreviewed technical proof-of-concept data.",
+            "provenanceIds": [
+              "prov.machine"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lex.63a-64a-631.noun",
+        "lemma": "غَيْر",
+        "normalized": "غير",
+        "pos": "noun",
+        "rootRef": "root.63a-64a-631",
+        "senses": [
+          {
+            "id": "lex.63a-64a-631.noun.sense.machine",
+            "glosses": [
+              "not, other than — excluding the group described next"
+            ],
+            "definition": "Claude Opus contextual analysis; unreviewed technical proof-of-concept data.",
+            "provenanceIds": [
+              "prov.machine"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lex.645-63a-636-648-628.noun",
+        "lemma": "مَغْضُوب",
+        "normalized": "مغضوب",
+        "pos": "noun",
+        "rootRef": "root.63a-636-628",
+        "senses": [
+          {
+            "id": "lex.645-63a-636-648-628.noun.sense.machine",
+            "glosses": [
+              "those brought under anger — a passive participle left agentless"
+            ],
+            "definition": "Claude Opus contextual analysis; unreviewed technical proof-of-concept data.",
+            "provenanceIds": [
+              "prov.machine"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lex.644-627.particle",
+        "lemma": "لَا",
+        "normalized": "لا",
+        "pos": "particle",
+        "senses": [
+          {
+            "id": "lex.644-627.particle.sense.machine",
+            "glosses": [
+              "and not — the conjunction with the negative particle, extending the exclusion"
+            ],
+            "definition": "Claude Opus contextual analysis; unreviewed technical proof-of-concept data.",
+            "provenanceIds": [
+              "prov.machine"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lex.636-627-644.noun",
+        "lemma": "ضَالّ",
+        "normalized": "ضال",
+        "pos": "noun",
+        "rootRef": "root.636-644-644",
+        "senses": [
+          {
+            "id": "lex.636-627-644.noun.sense.machine",
+            "glosses": [
+              "those who stray, who have lost the way"
+            ],
+            "definition": "Claude Opus contextual analysis; unreviewed technical proof-of-concept data.",
+            "provenanceIds": [
+              "prov.machine"
+            ]
+          }
+        ]
+      }
+    ],
+    "roots": [
+      {
+        "id": "root.633-645-648",
+        "radicals": [
+          "س",
+          "م",
+          "و"
+        ],
+        "display": "س – م – و"
+      },
+      {
+        "id": "root.631-62d-645",
+        "radicals": [
+          "ر",
+          "ح",
+          "م"
+        ],
+        "display": "ر – ح – م"
+      },
+      {
+        "id": "root.62d-645-62f",
+        "radicals": [
+          "ح",
+          "م",
+          "د"
+        ],
+        "display": "ح – م – د"
+      },
+      {
+        "id": "root.631-628-628",
+        "radicals": [
+          "ر",
+          "ب",
+          "ب"
+        ],
+        "display": "ر – ب – ب"
+      },
+      {
+        "id": "root.639-644-645",
+        "radicals": [
+          "ع",
+          "ل",
+          "م"
+        ],
+        "display": "ع – ل – م"
+      },
+      {
+        "id": "root.645-644-643",
+        "radicals": [
+          "م",
+          "ل",
+          "ك"
+        ],
+        "display": "م – ل – ك"
+      },
+      {
+        "id": "root.64a-648-645",
+        "radicals": [
+          "ي",
+          "و",
+          "م"
+        ],
+        "display": "ي – و – م"
+      },
+      {
+        "id": "root.62f-64a-646",
+        "radicals": [
+          "د",
+          "ي",
+          "ن"
+        ],
+        "display": "د – ي – ن"
+      },
+      {
+        "id": "root.639-628-62f",
+        "radicals": [
+          "ع",
+          "ب",
+          "د"
+        ],
+        "display": "ع – ب – د"
+      },
+      {
+        "id": "root.639-648-646",
+        "radicals": [
+          "ع",
+          "و",
+          "ن"
+        ],
+        "display": "ع – و – ن"
+      },
+      {
+        "id": "root.647-62f-64a",
+        "radicals": [
+          "ه",
+          "د",
+          "ي"
+        ],
+        "display": "ه – د – ي"
+      },
+      {
+        "id": "root.635-631-637",
+        "radicals": [
+          "ص",
+          "ر",
+          "ط"
+        ],
+        "display": "ص – ر – ط"
+      },
+      {
+        "id": "root.642-648-645",
+        "radicals": [
+          "ق",
+          "و",
+          "م"
+        ],
+        "display": "ق – و – م"
+      },
+      {
+        "id": "root.646-639-645",
+        "radicals": [
+          "ن",
+          "ع",
+          "م"
+        ],
+        "display": "ن – ع – م"
+      },
+      {
+        "id": "root.63a-64a-631",
+        "radicals": [
+          "غ",
+          "ي",
+          "ر"
+        ],
+        "display": "غ – ي – ر"
+      },
+      {
+        "id": "root.63a-636-628",
+        "radicals": [
+          "غ",
+          "ض",
+          "ب"
+        ],
+        "display": "غ – ض – ب"
+      },
+      {
+        "id": "root.636-644-644",
+        "radicals": [
+          "ض",
+          "ل",
+          "ل"
+        ],
+        "display": "ض – ل – ل"
+      }
+    ]
+  },
+  "provenance": [
+    {
+      "id": "prov.source",
+      "label": "Tanzil Project Uthmani Quran text",
+      "sourceUrl": "https://tanzil.net/docs/download",
+      "retrievedAt": "2026-08-29T00:00:00Z",
+      "license": "CC-BY-3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "attribution": "Tanzil Project",
+      "method": "imported",
+      "notes": "Arabic text and unit divisions were imported verbatim; source English was excluded from the generation input."
+    },
+    {
+      "id": "prov.machine",
+      "label": "Claude Opus translation and linguistic analysis",
+      "retrievedAt": "2026-08-29T00:00:00Z",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "method": "machine-generated",
+      "notes": "Fresh independent analysis and translation from the Uthmani Arabic source. Segmentation keeps combining marks with their base letters; the definite article is limited to its own alif-lam."
+    }
+  ],
+  "metadata": {
+    "status": "technical-proof-of-concept",
+    "canonicalCitation": "Surah 1 · Al-Fatiha",
+    "unitCount": 7,
+    "wordCount": 29,
+    "model": "Claude Opus",
+    "alignmentPolicy": "Every contextual gloss is exactly token-aligned. Editorial translations include exact normalized phrase matches when safe plus conservative complete-unit fallbacks."
+  }
+}

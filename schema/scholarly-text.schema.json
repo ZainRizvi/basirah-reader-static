@@ -1,0 +1,304 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://basirah-reader.vercel.app/schema/scholarly-text.schema.json",
+  "title": "Basirah Compact Scholarly Text",
+  "description": "Canonical review-oriented storage for Arabic text, glosses, translation, morphology, local token spans, structure, and provenance. Runtime layers and selectors are derived.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "id", "documentType", "revision", "work", "rights", "structure", "content", "units", "lexicon", "provenance"],
+  "properties": {
+    "schemaVersion": { "const": "2.0.0" },
+    "id": { "$ref": "#/$defs/id" },
+    "documentType": { "enum": ["quran", "hadith", "dua", "ziyarat", "scholarly-book", "other"] },
+    "revision": { "type": "string", "minLength": 1 },
+    "work": { "$ref": "#/$defs/work" },
+    "rights": { "$ref": "#/$defs/rights" },
+    "structure": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/structureNode" } },
+    "content": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source", "gloss", "translation"],
+      "properties": {
+        "source": { "$ref": "#/$defs/layerDescriptor" },
+        "gloss": { "$ref": "#/$defs/glossDescriptor" },
+        "translation": { "$ref": "#/$defs/translationDescriptor" }
+      }
+    },
+    "units": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/unit" } },
+    "lexicon": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["lexemes", "roots"],
+      "properties": {
+        "lexemes": { "type": "array", "items": { "$ref": "#/$defs/lexeme" } },
+        "roots": { "type": "array", "items": { "$ref": "#/$defs/root" } }
+      }
+    },
+    "provenance": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/provenance" } },
+    "metadata": { "type": "object" }
+  },
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._:-]*$" },
+    "work": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "language"],
+      "properties": {
+        "title": { "type": "string", "minLength": 1 },
+        "titleArabic": { "type": "string" },
+        "language": { "type": "string", "minLength": 2 },
+        "identifiers": { "type": "object", "additionalProperties": { "type": "string" } }
+      }
+    },
+    "rights": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["license"],
+      "properties": {
+        "license": { "type": "string", "minLength": 1 },
+        "licenseUrl": { "type": "string", "format": "uri" },
+        "attribution": { "type": "string" },
+        "notes": { "type": "string" }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "label"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "label": { "type": "string", "minLength": 1 },
+        "sourceUrl": { "type": "string", "format": "uri" },
+        "retrievedAt": { "type": "string", "format": "date-time" },
+        "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "license": { "type": "string" },
+        "licenseUrl": { "type": "string", "format": "uri" },
+        "attribution": { "type": "string" },
+        "method": { "enum": ["transcribed", "imported", "machine-generated", "human-authored"] },
+        "notes": { "type": "string" }
+      }
+    },
+    "structureNode": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "type", "order"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "type": { "enum": ["work", "volume", "book", "chapter", "section", "paragraph", "verse", "invocation", "instruction", "isnad", "matn", "footnote", "custom"] },
+        "order": { "type": "integer", "minimum": 0 },
+        "parentId": { "$ref": "#/$defs/id" },
+        "label": { "type": "string" },
+        "citation": { "type": "string" },
+        "metadata": { "type": "object" }
+      }
+    },
+    "layerDescriptor": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "language", "direction", "revision", "label", "provenanceIds"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "language": { "type": "string", "minLength": 2 },
+        "direction": { "enum": ["ltr", "rtl"] },
+        "revision": { "type": "string", "minLength": 1 },
+        "label": { "type": "string", "minLength": 1 },
+        "provenanceIds": { "type": "array", "items": { "$ref": "#/$defs/id" } },
+        "metadata": { "type": "object" },
+        "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+      }
+    },
+    "glossDescriptor": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "language", "direction", "revision", "label", "provenanceIds", "alignment"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "language": { "type": "string", "minLength": 2 },
+        "direction": { "enum": ["ltr", "rtl"] },
+        "revision": { "type": "string", "minLength": 1 },
+        "label": { "type": "string", "minLength": 1 },
+        "provenanceIds": { "type": "array", "items": { "$ref": "#/$defs/id" } },
+        "metadata": { "type": "object" },
+        "alignment": { "$ref": "#/$defs/alignmentPolicy" }
+      }
+    },
+    "translationDescriptor": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "language", "direction", "revision", "label", "provenanceIds", "fallbackAlignment"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "language": { "type": "string", "minLength": 2 },
+        "direction": { "enum": ["ltr", "rtl"] },
+        "revision": { "type": "string", "minLength": 1 },
+        "label": { "type": "string", "minLength": 1 },
+        "provenanceIds": { "type": "array", "items": { "$ref": "#/$defs/id" } },
+        "metadata": { "type": "object" },
+        "fallbackAlignment": { "$ref": "#/$defs/alignmentPolicy" }
+      }
+    },
+    "alignmentPolicy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["granularity", "precision", "relation", "method", "reviewStatus", "provenanceIds"],
+      "properties": {
+        "granularity": { "enum": ["word", "phrase", "clause", "unit"] },
+        "precision": { "enum": ["exact", "approximate", "broad"] },
+        "relation": { "enum": ["translation", "expansion", "contraction", "implicit", "omission"] },
+        "method": { "enum": ["human", "machine", "imported"] },
+        "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+        "reviewStatus": { "enum": ["unreviewed", "machine-reviewed", "human-reviewed"] },
+        "provenanceIds": { "type": "array", "items": { "$ref": "#/$defs/id" } },
+        "notes": { "type": "string" }
+      }
+    },
+    "segment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["role", "text"],
+      "properties": {
+        "role": { "enum": ["prefix", "stem", "suffix", "clitic", "other"] },
+        "text": { "type": "string", "minLength": 1 },
+        "pos": { "type": "string" },
+        "features": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "annotation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "ranges"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "type": { "enum": ["root-radical", "named-entity", "custom"] },
+        "ranges": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["start", "end"],
+            "properties": {
+              "start": { "type": "integer", "minimum": 0 },
+              "end": { "type": "integer", "minimum": 1 }
+            }
+          }
+        },
+        "value": { "type": "string" }
+      }
+    },
+    "token": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text"],
+      "properties": {
+        "text": { "type": "string", "minLength": 1 },
+        "normalized": { "type": "string" },
+        "transliteration": { "type": "string" },
+        "contextualGloss": { "type": "string" },
+        "glossConfidence": { "type": "number", "minimum": 0, "maximum": 1 },
+        "lexemeRef": { "$ref": "#/$defs/id" },
+        "morphology": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["segments"],
+          "properties": {
+            "segments": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/segment" } },
+            "annotations": { "type": "array", "items": { "$ref": "#/$defs/annotation" } },
+            "pos": { "type": "string" },
+            "features": { "type": "array", "items": { "type": "string" } }
+          }
+        }
+      }
+    },
+    "translationAlignment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["sourceTokens", "targetTokens", "granularity", "precision", "relation", "method", "reviewStatus", "provenanceIds"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "sourceTokens": { "type": "array", "minItems": 1, "items": { "type": "integer", "minimum": 0 }, "uniqueItems": true },
+        "targetTokens": { "type": "array", "minItems": 1, "items": { "type": "integer", "minimum": 0 }, "uniqueItems": true },
+        "granularity": { "enum": ["word", "phrase", "clause"] },
+        "precision": { "enum": ["exact", "approximate", "broad"] },
+        "relation": { "enum": ["translation", "expansion", "contraction", "implicit", "omission"] },
+        "method": { "enum": ["human", "machine", "imported"] },
+        "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+        "reviewStatus": { "enum": ["unreviewed", "machine-reviewed", "human-reviewed"] },
+        "provenanceIds": { "type": "array", "items": { "$ref": "#/$defs/id" } },
+        "notes": { "type": "string" }
+      }
+    },
+    "apparatusEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "note"],
+      "properties": {
+        "type": { "enum": ["variant", "editorial-insertion", "source-note", "correction"] },
+        "start": { "type": "integer", "minimum": 0 },
+        "end": { "type": "integer", "minimum": 1 },
+        "text": { "type": "string" },
+        "witnesses": { "type": "array", "items": { "type": "string" } },
+        "note": { "type": "string", "minLength": 1 },
+        "provenanceIds": { "type": "array", "items": { "$ref": "#/$defs/id" } }
+      }
+    },
+    "unit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "structureNodeId", "order", "arabic", "tokens"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "structureNodeId": { "$ref": "#/$defs/id" },
+        "order": { "type": "integer", "minimum": 0 },
+        "arabic": { "type": "string", "minLength": 1 },
+        "tokens": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/token" } },
+        "glossUnitId": { "$ref": "#/$defs/id" },
+        "translation": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["id", "text"],
+          "properties": {
+            "id": { "$ref": "#/$defs/id" },
+            "text": { "type": "string", "minLength": 1 }
+          }
+        },
+        "translationAlignments": { "type": "array", "items": { "$ref": "#/$defs/translationAlignment" } },
+        "apparatus": { "type": "array", "items": { "$ref": "#/$defs/apparatusEntry" } }
+      }
+    },
+    "sense": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "glosses"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "glosses": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+        "definition": { "type": "string" },
+        "provenanceIds": { "type": "array", "items": { "$ref": "#/$defs/id" } }
+      }
+    },
+    "lexeme": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "lemma", "normalized", "senses"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "lemma": { "type": "string" },
+        "normalized": { "type": "string" },
+        "pos": { "type": "string" },
+        "rootRef": { "$ref": "#/$defs/id" },
+        "senses": { "type": "array", "items": { "$ref": "#/$defs/sense" } }
+      }
+    },
+    "root": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "radicals", "display"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "radicals": { "type": "array", "minItems": 2, "items": { "type": "string" } },
+        "display": { "type": "string" }
+      }
+    }
+  }
+}

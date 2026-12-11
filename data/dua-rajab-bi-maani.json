@@ -1,0 +1,2433 @@
+{
+  "schemaVersion": "2.0.0",
+  "id": "dua.rajab-bi-maani",
+  "documentType": "dua",
+  "revision": "rajab-bi-maani-r1",
+  "work": {
+    "title": "Dua of Rajab · Bi Maʿānī",
+    "titleArabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ بِمَعَانِي",
+    "language": "ar",
+    "identifiers": {
+      "source": "https://www.duas.org/mobile/rajab-everyday.html#collapse17"
+    }
+  },
+  "rights": {
+    "license": "Arabic source terms apply",
+    "attribution": "Duas.org"
+  },
+  "structure": [
+    {
+      "id": "work.drbm",
+      "type": "work",
+      "order": 1,
+      "label": "Dua of Rajab · Bi Maʿānī"
+    },
+    {
+      "id": "section.drbm.opening",
+      "type": "section",
+      "order": 1,
+      "parentId": "work.drbm",
+      "label": "Opening invocation"
+    },
+    {
+      "id": "section.drbm.divine-attributes",
+      "type": "section",
+      "order": 2,
+      "parentId": "work.drbm",
+      "label": "Divine attributes"
+    },
+    {
+      "id": "section.drbm.blessings",
+      "type": "section",
+      "order": 3,
+      "parentId": "work.drbm",
+      "label": "Blessings for Rajab"
+    },
+    {
+      "id": "paragraph.drbm.1",
+      "type": "paragraph",
+      "order": 1,
+      "parentId": "section.drbm.opening"
+    },
+    {
+      "id": "paragraph.drbm.2",
+      "type": "paragraph",
+      "order": 2,
+      "parentId": "section.drbm.opening"
+    },
+    {
+      "id": "paragraph.drbm.3",
+      "type": "paragraph",
+      "order": 3,
+      "parentId": "section.drbm.opening"
+    },
+    {
+      "id": "paragraph.drbm.4",
+      "type": "paragraph",
+      "order": 4,
+      "parentId": "section.drbm.opening"
+    },
+    {
+      "id": "paragraph.drbm.5",
+      "type": "paragraph",
+      "order": 5,
+      "parentId": "section.drbm.opening"
+    },
+    {
+      "id": "paragraph.drbm.6",
+      "type": "paragraph",
+      "order": 6,
+      "parentId": "section.drbm.opening"
+    },
+    {
+      "id": "paragraph.drbm.7",
+      "type": "paragraph",
+      "order": 7,
+      "parentId": "section.drbm.opening"
+    },
+    {
+      "id": "paragraph.drbm.8",
+      "type": "paragraph",
+      "order": 8,
+      "parentId": "section.drbm.opening"
+    },
+    {
+      "id": "paragraph.drbm.9",
+      "type": "paragraph",
+      "order": 9,
+      "parentId": "section.drbm.opening"
+    },
+    {
+      "id": "paragraph.drbm.10",
+      "type": "paragraph",
+      "order": 10,
+      "parentId": "section.drbm.opening"
+    },
+    {
+      "id": "paragraph.drbm.11",
+      "type": "paragraph",
+      "order": 11,
+      "parentId": "section.drbm.opening"
+    },
+    {
+      "id": "paragraph.drbm.12",
+      "type": "paragraph",
+      "order": 12,
+      "parentId": "section.drbm.opening"
+    },
+    {
+      "id": "paragraph.drbm.13",
+      "type": "paragraph",
+      "order": 13,
+      "parentId": "section.drbm.opening"
+    },
+    {
+      "id": "paragraph.drbm.14",
+      "type": "paragraph",
+      "order": 14,
+      "parentId": "section.drbm.opening"
+    },
+    {
+      "id": "paragraph.drbm.15",
+      "type": "paragraph",
+      "order": 15,
+      "parentId": "section.drbm.opening"
+    },
+    {
+      "id": "paragraph.drbm.16",
+      "type": "paragraph",
+      "order": 16,
+      "parentId": "section.drbm.opening"
+    },
+    {
+      "id": "paragraph.drbm.17",
+      "type": "paragraph",
+      "order": 17,
+      "parentId": "section.drbm.opening"
+    },
+    {
+      "id": "paragraph.drbm.18",
+      "type": "paragraph",
+      "order": 18,
+      "parentId": "section.drbm.opening"
+    },
+    {
+      "id": "paragraph.drbm.19",
+      "type": "paragraph",
+      "order": 19,
+      "parentId": "section.drbm.opening"
+    },
+    {
+      "id": "paragraph.drbm.20",
+      "type": "paragraph",
+      "order": 20,
+      "parentId": "section.drbm.opening"
+    },
+    {
+      "id": "paragraph.drbm.21",
+      "type": "paragraph",
+      "order": 21,
+      "parentId": "section.drbm.opening"
+    },
+    {
+      "id": "paragraph.drbm.22",
+      "type": "paragraph",
+      "order": 22,
+      "parentId": "section.drbm.opening"
+    },
+    {
+      "id": "paragraph.drbm.23",
+      "type": "paragraph",
+      "order": 23,
+      "parentId": "section.drbm.opening"
+    },
+    {
+      "id": "paragraph.drbm.24",
+      "type": "paragraph",
+      "order": 24,
+      "parentId": "section.drbm.opening"
+    },
+    {
+      "id": "paragraph.drbm.25",
+      "type": "paragraph",
+      "order": 25,
+      "parentId": "section.drbm.divine-attributes"
+    },
+    {
+      "id": "paragraph.drbm.26",
+      "type": "paragraph",
+      "order": 26,
+      "parentId": "section.drbm.divine-attributes"
+    },
+    {
+      "id": "paragraph.drbm.27",
+      "type": "paragraph",
+      "order": 27,
+      "parentId": "section.drbm.divine-attributes"
+    },
+    {
+      "id": "paragraph.drbm.28",
+      "type": "paragraph",
+      "order": 28,
+      "parentId": "section.drbm.divine-attributes"
+    },
+    {
+      "id": "paragraph.drbm.29",
+      "type": "paragraph",
+      "order": 29,
+      "parentId": "section.drbm.divine-attributes"
+    },
+    {
+      "id": "paragraph.drbm.30",
+      "type": "paragraph",
+      "order": 30,
+      "parentId": "section.drbm.divine-attributes"
+    },
+    {
+      "id": "paragraph.drbm.31",
+      "type": "paragraph",
+      "order": 31,
+      "parentId": "section.drbm.divine-attributes"
+    },
+    {
+      "id": "paragraph.drbm.32",
+      "type": "paragraph",
+      "order": 32,
+      "parentId": "section.drbm.divine-attributes"
+    },
+    {
+      "id": "paragraph.drbm.33",
+      "type": "paragraph",
+      "order": 33,
+      "parentId": "section.drbm.divine-attributes"
+    },
+    {
+      "id": "paragraph.drbm.34",
+      "type": "paragraph",
+      "order": 34,
+      "parentId": "section.drbm.divine-attributes"
+    },
+    {
+      "id": "paragraph.drbm.35",
+      "type": "paragraph",
+      "order": 35,
+      "parentId": "section.drbm.divine-attributes"
+    },
+    {
+      "id": "paragraph.drbm.36",
+      "type": "paragraph",
+      "order": 36,
+      "parentId": "section.drbm.divine-attributes"
+    },
+    {
+      "id": "paragraph.drbm.37",
+      "type": "paragraph",
+      "order": 37,
+      "parentId": "section.drbm.divine-attributes"
+    },
+    {
+      "id": "paragraph.drbm.38",
+      "type": "paragraph",
+      "order": 38,
+      "parentId": "section.drbm.divine-attributes"
+    },
+    {
+      "id": "paragraph.drbm.39",
+      "type": "paragraph",
+      "order": 39,
+      "parentId": "section.drbm.divine-attributes"
+    },
+    {
+      "id": "paragraph.drbm.40",
+      "type": "paragraph",
+      "order": 40,
+      "parentId": "section.drbm.divine-attributes"
+    },
+    {
+      "id": "paragraph.drbm.41",
+      "type": "paragraph",
+      "order": 41,
+      "parentId": "section.drbm.blessings"
+    },
+    {
+      "id": "paragraph.drbm.42",
+      "type": "paragraph",
+      "order": 42,
+      "parentId": "section.drbm.blessings"
+    },
+    {
+      "id": "paragraph.drbm.43",
+      "type": "paragraph",
+      "order": 43,
+      "parentId": "section.drbm.blessings"
+    },
+    {
+      "id": "paragraph.drbm.44",
+      "type": "paragraph",
+      "order": 44,
+      "parentId": "section.drbm.blessings"
+    },
+    {
+      "id": "paragraph.drbm.45",
+      "type": "paragraph",
+      "order": 45,
+      "parentId": "section.drbm.blessings"
+    },
+    {
+      "id": "paragraph.drbm.46",
+      "type": "paragraph",
+      "order": 46,
+      "parentId": "section.drbm.blessings"
+    },
+    {
+      "id": "paragraph.drbm.47",
+      "type": "paragraph",
+      "order": 47,
+      "parentId": "section.drbm.blessings"
+    },
+    {
+      "id": "paragraph.drbm.48",
+      "type": "paragraph",
+      "order": 48,
+      "parentId": "section.drbm.blessings"
+    },
+    {
+      "id": "paragraph.drbm.49",
+      "type": "paragraph",
+      "order": 49,
+      "parentId": "section.drbm.blessings"
+    },
+    {
+      "id": "paragraph.drbm.50",
+      "type": "paragraph",
+      "order": 50,
+      "parentId": "section.drbm.blessings"
+    },
+    {
+      "id": "paragraph.drbm.51",
+      "type": "paragraph",
+      "order": 51,
+      "parentId": "section.drbm.blessings"
+    },
+    {
+      "id": "paragraph.drbm.52",
+      "type": "paragraph",
+      "order": 52,
+      "parentId": "section.drbm.blessings"
+    },
+    {
+      "id": "paragraph.drbm.53",
+      "type": "paragraph",
+      "order": 53,
+      "parentId": "section.drbm.blessings"
+    },
+    {
+      "id": "paragraph.drbm.54",
+      "type": "paragraph",
+      "order": 54,
+      "parentId": "section.drbm.blessings"
+    },
+    {
+      "id": "paragraph.drbm.55",
+      "type": "paragraph",
+      "order": 55,
+      "parentId": "section.drbm.blessings"
+    },
+    {
+      "id": "paragraph.drbm.56",
+      "type": "paragraph",
+      "order": 56,
+      "parentId": "section.drbm.blessings"
+    },
+    {
+      "id": "paragraph.drbm.57",
+      "type": "paragraph",
+      "order": 57,
+      "parentId": "section.drbm.blessings"
+    },
+    {
+      "id": "paragraph.drbm.58",
+      "type": "paragraph",
+      "order": 58,
+      "parentId": "section.drbm.blessings"
+    },
+    {
+      "id": "paragraph.drbm.59",
+      "type": "paragraph",
+      "order": 59,
+      "parentId": "section.drbm.blessings"
+    },
+    {
+      "id": "paragraph.drbm.60",
+      "type": "paragraph",
+      "order": 60,
+      "parentId": "section.drbm.blessings"
+    },
+    {
+      "id": "paragraph.drbm.61",
+      "type": "paragraph",
+      "order": 61,
+      "parentId": "section.drbm.blessings"
+    },
+    {
+      "id": "paragraph.drbm.62",
+      "type": "paragraph",
+      "order": 62,
+      "parentId": "section.drbm.blessings"
+    },
+    {
+      "id": "paragraph.drbm.63",
+      "type": "paragraph",
+      "order": 63,
+      "parentId": "section.drbm.blessings"
+    },
+    {
+      "id": "paragraph.drbm.64",
+      "type": "paragraph",
+      "order": 64,
+      "parentId": "section.drbm.blessings"
+    },
+    {
+      "id": "paragraph.drbm.65",
+      "type": "paragraph",
+      "order": 65,
+      "parentId": "section.drbm.blessings"
+    }
+  ],
+  "content": {
+    "source": {
+      "id": "layer.ar",
+      "language": "ar",
+      "direction": "rtl",
+      "revision": "rajab-bi-maani-r1-ar",
+      "label": "Arabic text",
+      "provenanceIds": [
+        "prov.source"
+      ]
+    },
+    "gloss": {
+      "id": "layer.en.gloss",
+      "language": "en",
+      "direction": "ltr",
+      "revision": "rajab-bi-maani-r1-gloss",
+      "label": "Word-by-word English",
+      "provenanceIds": [
+        "prov.machine"
+      ],
+      "metadata": {
+        "reviewStatus": "unreviewed",
+        "suitability": "technical-prototype-only"
+      },
+      "alignment": {
+        "granularity": "word",
+        "precision": "exact",
+        "relation": "translation",
+        "method": "machine",
+        "reviewStatus": "unreviewed",
+        "provenanceIds": [
+          "prov.machine"
+        ]
+      }
+    },
+    "translation": {
+      "id": "layer.en.poc",
+      "language": "en",
+      "direction": "ltr",
+      "revision": "rajab-bi-maani-r1-poc",
+      "label": "Phrase-by-phrase English",
+      "provenanceIds": [
+        "prov.machine"
+      ],
+      "metadata": {
+        "reviewStatus": "unreviewed",
+        "suitability": "technical-prototype-only"
+      },
+      "fallbackAlignment": {
+        "granularity": "unit",
+        "precision": "broad",
+        "relation": "translation",
+        "method": "machine",
+        "confidence": 0.76,
+        "reviewStatus": "unreviewed",
+        "provenanceIds": [
+          "prov.machine"
+        ]
+      }
+    }
+  },
+  "units": [
+    {
+      "id": "ar.drbm.1",
+      "structureNodeId": "paragraph.drbm.1",
+      "order": 1,
+      "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمٰنِ ٱلرَّحِيمِ",
+      "tokens": [
+        {
+          "text": "بِسْمِ",
+          "contextualGloss": "in the name of"
+        },
+        {
+          "text": "ٱللَّهِ",
+          "contextualGloss": "Allah"
+        },
+        {
+          "text": "ٱلرَّحْمٰنِ",
+          "contextualGloss": "the All-Merciful"
+        },
+        {
+          "text": "ٱلرَّحِيمِ",
+          "contextualGloss": "the Ever-Merciful"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.1",
+      "translation": {
+        "id": "en.poc.drbm.1",
+        "text": "In the name of Allah, the All-Merciful, the Ever-Merciful."
+      }
+    },
+    {
+      "id": "ar.drbm.2",
+      "structureNodeId": "paragraph.drbm.2",
+      "order": 2,
+      "arabic": "اَللَّهُمَّ إنِّي أَسْأَلُكَ بِمَعَانِي جَمِيعِ مَا يَدْعُوكَ بِهِ وُلاةُ أَمْرِكَ",
+      "tokens": [
+        {
+          "text": "اَللَّهُمَّ",
+          "contextualGloss": "O Allah"
+        },
+        {
+          "text": "إنِّي",
+          "contextualGloss": "indeed I"
+        },
+        {
+          "text": "أَسْأَلُكَ",
+          "contextualGloss": "I ask You"
+        },
+        {
+          "text": "بِمَعَانِي",
+          "contextualGloss": "by the meanings of"
+        },
+        {
+          "text": "جَمِيعِ",
+          "contextualGloss": "all of"
+        },
+        {
+          "text": "مَا",
+          "contextualGloss": "what"
+        },
+        {
+          "text": "يَدْعُوكَ",
+          "contextualGloss": "invoke You"
+        },
+        {
+          "text": "بِهِ",
+          "contextualGloss": "by it"
+        },
+        {
+          "text": "وُلاةُ",
+          "contextualGloss": "guardians of"
+        },
+        {
+          "text": "أَمْرِكَ",
+          "contextualGloss": "Your command"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.2",
+      "translation": {
+        "id": "en.poc.drbm.2",
+        "text": "O Allah, I ask You by the meanings of all that those entrusted with Your command invoke You by,"
+      }
+    },
+    {
+      "id": "ar.drbm.3",
+      "structureNodeId": "paragraph.drbm.3",
+      "order": 3,
+      "arabic": "ٱلْمَأْمُونُونَ عَلَىٰ سِرِّكَ",
+      "tokens": [
+        {
+          "text": "ٱلْمَأْمُونُونَ",
+          "contextualGloss": "those entrusted"
+        },
+        {
+          "text": "عَلَىٰ",
+          "contextualGloss": "with"
+        },
+        {
+          "text": "سِرِّكَ",
+          "contextualGloss": "Your secret"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.3",
+      "translation": {
+        "id": "en.poc.drbm.3",
+        "text": "those entrusted with Your secret,"
+      }
+    },
+    {
+      "id": "ar.drbm.4",
+      "structureNodeId": "paragraph.drbm.4",
+      "order": 4,
+      "arabic": "ٱلْمُسْتَبْشِرُونَ بأَمْرِكَ",
+      "tokens": [
+        {
+          "text": "ٱلْمُسْتَبْشِرُونَ",
+          "contextualGloss": "those who rejoice"
+        },
+        {
+          "text": "بأَمْرِكَ",
+          "contextualGloss": "in Your command"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.4",
+      "translation": {
+        "id": "en.poc.drbm.4",
+        "text": "those who rejoice in Your command,"
+      }
+    },
+    {
+      "id": "ar.drbm.5",
+      "structureNodeId": "paragraph.drbm.5",
+      "order": 5,
+      "arabic": "ٱلْوَاصِفُونَ لِقُدْرَتِكَ",
+      "tokens": [
+        {
+          "text": "ٱلْوَاصِفُونَ",
+          "contextualGloss": "those who describe"
+        },
+        {
+          "text": "لِقُدْرَتِكَ",
+          "contextualGloss": "of Your power"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.5",
+      "translation": {
+        "id": "en.poc.drbm.5",
+        "text": "those who describe Your power"
+      }
+    },
+    {
+      "id": "ar.drbm.6",
+      "structureNodeId": "paragraph.drbm.6",
+      "order": 6,
+      "arabic": "ٱلْمُعْلِنُونَ لِعَظَمَتِكَ",
+      "tokens": [
+        {
+          "text": "ٱلْمُعْلِنُونَ",
+          "contextualGloss": "those who proclaim"
+        },
+        {
+          "text": "لِعَظَمَتِكَ",
+          "contextualGloss": "of Your greatness"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.6",
+      "translation": {
+        "id": "en.poc.drbm.6",
+        "text": "and those who proclaim Your greatness."
+      }
+    },
+    {
+      "id": "ar.drbm.7",
+      "structureNodeId": "paragraph.drbm.7",
+      "order": 7,
+      "arabic": "أَسْأَلُكَ بِمَا نَطَقَ فِيهِمْ مِنْ مَشِيئَتِكَ",
+      "tokens": [
+        {
+          "text": "أَسْأَلُكَ",
+          "contextualGloss": "I ask You"
+        },
+        {
+          "text": "بِمَا",
+          "contextualGloss": "by what"
+        },
+        {
+          "text": "نَطَقَ",
+          "contextualGloss": "spoke"
+        },
+        {
+          "text": "فِيهِمْ",
+          "contextualGloss": "in them"
+        },
+        {
+          "text": "مِنْ",
+          "contextualGloss": "of"
+        },
+        {
+          "text": "مَشِيئَتِكَ",
+          "contextualGloss": "Your will"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.7",
+      "translation": {
+        "id": "en.poc.drbm.7",
+        "text": "I ask You by what spoke in them of Your will."
+      }
+    },
+    {
+      "id": "ar.drbm.8",
+      "structureNodeId": "paragraph.drbm.8",
+      "order": 8,
+      "arabic": "فَجَعَلْتَهُمْ مَعَادِنَ لِكَلِمَاتِكَ",
+      "tokens": [
+        {
+          "text": "فَجَعَلْتَهُمْ",
+          "contextualGloss": "so You made them"
+        },
+        {
+          "text": "مَعَادِنَ",
+          "contextualGloss": "repositories"
+        },
+        {
+          "text": "لِكَلِمَاتِكَ",
+          "contextualGloss": "of Your words"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.8",
+      "translation": {
+        "id": "en.poc.drbm.8",
+        "text": "You thus made them repositories of Your words,"
+      }
+    },
+    {
+      "id": "ar.drbm.9",
+      "structureNodeId": "paragraph.drbm.9",
+      "order": 9,
+      "arabic": "وَأَرْكَاناً لِتَوْحِيدِكَ",
+      "tokens": [
+        {
+          "text": "وَأَرْكَاناً",
+          "contextualGloss": "and pillars"
+        },
+        {
+          "text": "لِتَوْحِيدِكَ",
+          "contextualGloss": "of Your oneness"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.9",
+      "translation": {
+        "id": "en.poc.drbm.9",
+        "text": "pillars of Your oneness,"
+      }
+    },
+    {
+      "id": "ar.drbm.10",
+      "structureNodeId": "paragraph.drbm.10",
+      "order": 10,
+      "arabic": "وَآيَاتِكَ وَمَقَامَاتِكَ الَّتِي لا تَعْطِيلَ لَهَا فِي كُلِّ مَكَانٍ",
+      "tokens": [
+        {
+          "text": "وَآيَاتِكَ",
+          "contextualGloss": "and Your signs"
+        },
+        {
+          "text": "وَمَقَامَاتِكَ",
+          "contextualGloss": "and Your stations"
+        },
+        {
+          "text": "الَّتِي",
+          "contextualGloss": "which"
+        },
+        {
+          "text": "لا",
+          "contextualGloss": "no"
+        },
+        {
+          "text": "تَعْطِيلَ",
+          "contextualGloss": "suspension"
+        },
+        {
+          "text": "لَهَا",
+          "contextualGloss": "for them"
+        },
+        {
+          "text": "فِي",
+          "contextualGloss": "in"
+        },
+        {
+          "text": "كُلِّ",
+          "contextualGloss": "every"
+        },
+        {
+          "text": "مَكَانٍ",
+          "contextualGloss": "place"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.10",
+      "translation": {
+        "id": "en.poc.drbm.10",
+        "text": "and Your signs and stations, whose activity never ceases anywhere."
+      }
+    },
+    {
+      "id": "ar.drbm.11",
+      "structureNodeId": "paragraph.drbm.11",
+      "order": 11,
+      "arabic": "يَعْرِفُكَ بِهَا مَنْ عَرَفَكَ",
+      "tokens": [
+        {
+          "text": "يَعْرِفُكَ",
+          "contextualGloss": "knows You"
+        },
+        {
+          "text": "بِهَا",
+          "contextualGloss": "through them"
+        },
+        {
+          "text": "مَنْ",
+          "contextualGloss": "whoever"
+        },
+        {
+          "text": "عَرَفَكَ",
+          "contextualGloss": "knows You"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.11",
+      "translation": {
+        "id": "en.poc.drbm.11",
+        "text": "Through them, those who know You come to know You."
+      }
+    },
+    {
+      "id": "ar.drbm.12",
+      "structureNodeId": "paragraph.drbm.12",
+      "order": 12,
+      "arabic": "لا فَرْقَ بَيْنَكَ وَبَيْنَهَا إِلاَّ أَنَّهُمْ عِبَادُكَ وَخَلْقُكَ",
+      "tokens": [
+        {
+          "text": "لا",
+          "contextualGloss": "no"
+        },
+        {
+          "text": "فَرْقَ",
+          "contextualGloss": "distinction"
+        },
+        {
+          "text": "بَيْنَكَ",
+          "contextualGloss": "between You"
+        },
+        {
+          "text": "وَبَيْنَهَا",
+          "contextualGloss": "and them"
+        },
+        {
+          "text": "إِلاَّ",
+          "contextualGloss": "except"
+        },
+        {
+          "text": "أَنَّهُمْ",
+          "contextualGloss": "that they are"
+        },
+        {
+          "text": "عِبَادُكَ",
+          "contextualGloss": "Your servants"
+        },
+        {
+          "text": "وَخَلْقُكَ",
+          "contextualGloss": "and Your creation"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.12",
+      "translation": {
+        "id": "en.poc.drbm.12",
+        "text": "There is no distinction between You and them except that they are Your servants and Your creation."
+      }
+    },
+    {
+      "id": "ar.drbm.13",
+      "structureNodeId": "paragraph.drbm.13",
+      "order": 13,
+      "arabic": "فَتْقُهَا وَرَتْقُهَا بِيَدِكَ",
+      "tokens": [
+        {
+          "text": "فَتْقُهَا",
+          "contextualGloss": "their opening"
+        },
+        {
+          "text": "وَرَتْقُهَا",
+          "contextualGloss": "and their closing"
+        },
+        {
+          "text": "بِيَدِكَ",
+          "contextualGloss": "in Your hand"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.13",
+      "translation": {
+        "id": "en.poc.drbm.13",
+        "text": "Their opening and closing are in Your hand."
+      }
+    },
+    {
+      "id": "ar.drbm.14",
+      "structureNodeId": "paragraph.drbm.14",
+      "order": 14,
+      "arabic": "بَدْؤُهَا مِنْكَ وَعَوْدُهَا إلَيْكَ",
+      "tokens": [
+        {
+          "text": "بَدْؤُهَا",
+          "contextualGloss": "their beginning"
+        },
+        {
+          "text": "مِنْكَ",
+          "contextualGloss": "from You"
+        },
+        {
+          "text": "وَعَوْدُهَا",
+          "contextualGloss": "and their return"
+        },
+        {
+          "text": "إلَيْكَ",
+          "contextualGloss": "to You"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.14",
+      "translation": {
+        "id": "en.poc.drbm.14",
+        "text": "Their beginning is from You, and their return is to You."
+      }
+    },
+    {
+      "id": "ar.drbm.15",
+      "structureNodeId": "paragraph.drbm.15",
+      "order": 15,
+      "arabic": "أَعْضَادٌ وَأَشْهَادٌ",
+      "tokens": [
+        {
+          "text": "أَعْضَادٌ",
+          "contextualGloss": "supporters"
+        },
+        {
+          "text": "وَأَشْهَادٌ",
+          "contextualGloss": "and witnesses"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.15",
+      "translation": {
+        "id": "en.poc.drbm.15",
+        "text": "They are supporters and witnesses,"
+      }
+    },
+    {
+      "id": "ar.drbm.16",
+      "structureNodeId": "paragraph.drbm.16",
+      "order": 16,
+      "arabic": "وَمُنَاةٌ وَأَذْوَادٌ",
+      "tokens": [
+        {
+          "text": "وَمُنَاةٌ",
+          "contextualGloss": "and allotters"
+        },
+        {
+          "text": "وَأَذْوَادٌ",
+          "contextualGloss": "and defenders"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.16",
+      "translation": {
+        "id": "en.poc.drbm.16",
+        "text": "allotters and defenders,"
+      }
+    },
+    {
+      "id": "ar.drbm.17",
+      "structureNodeId": "paragraph.drbm.17",
+      "order": 17,
+      "arabic": "وَحَفَظَةٌ وَرُوَّادٌ",
+      "tokens": [
+        {
+          "text": "وَحَفَظَةٌ",
+          "contextualGloss": "and guardians"
+        },
+        {
+          "text": "وَرُوَّادٌ",
+          "contextualGloss": "and scouts"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.17",
+      "translation": {
+        "id": "en.poc.drbm.17",
+        "text": "guardians and scouts."
+      }
+    },
+    {
+      "id": "ar.drbm.18",
+      "structureNodeId": "paragraph.drbm.18",
+      "order": 18,
+      "arabic": "فَبِهِمْ مَلَأْتَ سَمَاءَكَ وَأَرْضَكَ",
+      "tokens": [
+        {
+          "text": "فَبِهِمْ",
+          "contextualGloss": "so through them"
+        },
+        {
+          "text": "مَلَأْتَ",
+          "contextualGloss": "You filled"
+        },
+        {
+          "text": "سَمَاءَكَ",
+          "contextualGloss": "Your heaven"
+        },
+        {
+          "text": "وَأَرْضَكَ",
+          "contextualGloss": "and Your earth"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.18",
+      "translation": {
+        "id": "en.poc.drbm.18",
+        "text": "Through them You filled Your heaven and Your earth,"
+      }
+    },
+    {
+      "id": "ar.drbm.19",
+      "structureNodeId": "paragraph.drbm.19",
+      "order": 19,
+      "arabic": "حَتَّىٰ ظَهَرَ أَنْ لاَ إِلٰهَ إِلاَّ أَنْتَ",
+      "tokens": [
+        {
+          "text": "حَتَّىٰ",
+          "contextualGloss": "until"
+        },
+        {
+          "text": "ظَهَرَ",
+          "contextualGloss": "became clear"
+        },
+        {
+          "text": "أَنْ",
+          "contextualGloss": "that"
+        },
+        {
+          "text": "لاَ",
+          "contextualGloss": "no"
+        },
+        {
+          "text": "إِلٰهَ",
+          "contextualGloss": "god"
+        },
+        {
+          "text": "إِلاَّ",
+          "contextualGloss": "except"
+        },
+        {
+          "text": "أَنْتَ",
+          "contextualGloss": "You"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.19",
+      "translation": {
+        "id": "en.poc.drbm.19",
+        "text": "until it became clear that there is no god but You."
+      }
+    },
+    {
+      "id": "ar.drbm.20",
+      "structureNodeId": "paragraph.drbm.20",
+      "order": 20,
+      "arabic": "فَبِذٰلِكَ أَسْأَلُكَ",
+      "tokens": [
+        {
+          "text": "فَبِذٰلِكَ",
+          "contextualGloss": "so by that"
+        },
+        {
+          "text": "أَسْأَلُكَ",
+          "contextualGloss": "I ask You"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.20",
+      "translation": {
+        "id": "en.poc.drbm.20",
+        "text": "By all this I ask You,"
+      }
+    },
+    {
+      "id": "ar.drbm.21",
+      "structureNodeId": "paragraph.drbm.21",
+      "order": 21,
+      "arabic": "وَبِمَوَاقِعِ ٱلْعِزِّ مِنْ رَحْمَتِكَ",
+      "tokens": [
+        {
+          "text": "وَبِمَوَاقِعِ",
+          "contextualGloss": "and by places of"
+        },
+        {
+          "text": "ٱلْعِزِّ",
+          "contextualGloss": "honor"
+        },
+        {
+          "text": "مِنْ",
+          "contextualGloss": "from"
+        },
+        {
+          "text": "رَحْمَتِكَ",
+          "contextualGloss": "Your mercy"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.21",
+      "translation": {
+        "id": "en.poc.drbm.21",
+        "text": "and by places of honor that come from Your mercy,"
+      }
+    },
+    {
+      "id": "ar.drbm.22",
+      "structureNodeId": "paragraph.drbm.22",
+      "order": 22,
+      "arabic": "وَبِمَقَامَاتِكَ وَعَلامَاتِكَ",
+      "tokens": [
+        {
+          "text": "وَبِمَقَامَاتِكَ",
+          "contextualGloss": "and by Your stations"
+        },
+        {
+          "text": "وَعَلامَاتِكَ",
+          "contextualGloss": "and Your signs"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.22",
+      "translation": {
+        "id": "en.poc.drbm.22",
+        "text": "and by Your stations and Your signs,"
+      }
+    },
+    {
+      "id": "ar.drbm.23",
+      "structureNodeId": "paragraph.drbm.23",
+      "order": 23,
+      "arabic": "أَنْ تُصَلِّيَ عَلَىٰ مُحَمَّدٍ وَآلِهِ",
+      "tokens": [
+        {
+          "text": "أَنْ",
+          "contextualGloss": "to"
+        },
+        {
+          "text": "تُصَلِّيَ",
+          "contextualGloss": "You bless"
+        },
+        {
+          "text": "عَلَىٰ",
+          "contextualGloss": "upon"
+        },
+        {
+          "text": "مُحَمَّدٍ",
+          "contextualGloss": "Muhammad"
+        },
+        {
+          "text": "وَآلِهِ",
+          "contextualGloss": "and his household"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.23",
+      "translation": {
+        "id": "en.poc.drbm.23",
+        "text": "to bless Muhammad and his household"
+      }
+    },
+    {
+      "id": "ar.drbm.24",
+      "structureNodeId": "paragraph.drbm.24",
+      "order": 24,
+      "arabic": "وَأَنْ تَزِيدَنِي إِيـمَاناً وَتَثْبِيتاً",
+      "tokens": [
+        {
+          "text": "وَأَنْ",
+          "contextualGloss": "and to"
+        },
+        {
+          "text": "تَزِيدَنِي",
+          "contextualGloss": "You increase me"
+        },
+        {
+          "text": "إِيـمَاناً",
+          "contextualGloss": "in faith"
+        },
+        {
+          "text": "وَتَثْبِيتاً",
+          "contextualGloss": "and steadfastness"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.24",
+      "translation": {
+        "id": "en.poc.drbm.24",
+        "text": "and to increase me in faith and steadfastness."
+      }
+    },
+    {
+      "id": "ar.drbm.25",
+      "structureNodeId": "paragraph.drbm.25",
+      "order": 25,
+      "arabic": "يَا بَاطِناً فِي ظُهُورِهِ",
+      "tokens": [
+        {
+          "text": "يَا",
+          "contextualGloss": "O"
+        },
+        {
+          "text": "بَاطِناً",
+          "contextualGloss": "hidden"
+        },
+        {
+          "text": "فِي",
+          "contextualGloss": "in"
+        },
+        {
+          "text": "ظُهُورِهِ",
+          "contextualGloss": "His manifestation"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.25",
+      "translation": {
+        "id": "en.poc.drbm.25",
+        "text": "O You who are hidden in Your manifestation"
+      }
+    },
+    {
+      "id": "ar.drbm.26",
+      "structureNodeId": "paragraph.drbm.26",
+      "order": 26,
+      "arabic": "وَظَاهِراً فِي بُطُونِهِ وَمَكْنُونِهِ",
+      "tokens": [
+        {
+          "text": "وَظَاهِراً",
+          "contextualGloss": "and manifest"
+        },
+        {
+          "text": "فِي",
+          "contextualGloss": "in"
+        },
+        {
+          "text": "بُطُونِهِ",
+          "contextualGloss": "His inwardness"
+        },
+        {
+          "text": "وَمَكْنُونِهِ",
+          "contextualGloss": "and His concealment"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.26",
+      "translation": {
+        "id": "en.poc.drbm.26",
+        "text": "and manifest in Your inwardness and concealment."
+      }
+    },
+    {
+      "id": "ar.drbm.27",
+      "structureNodeId": "paragraph.drbm.27",
+      "order": 27,
+      "arabic": "يَا مُفَرِّقاً بَيْنَ ٱلنُّورِ وَٱلدَّيجُورِ",
+      "tokens": [
+        {
+          "text": "يَا",
+          "contextualGloss": "O"
+        },
+        {
+          "text": "مُفَرِّقاً",
+          "contextualGloss": "One who separates"
+        },
+        {
+          "text": "بَيْنَ",
+          "contextualGloss": "between"
+        },
+        {
+          "text": "ٱلنُّورِ",
+          "contextualGloss": "the light"
+        },
+        {
+          "text": "وَٱلدَّيجُورِ",
+          "contextualGloss": "and the deep darkness"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.27",
+      "translation": {
+        "id": "en.poc.drbm.27",
+        "text": "O You who separate light from deep darkness."
+      }
+    },
+    {
+      "id": "ar.drbm.28",
+      "structureNodeId": "paragraph.drbm.28",
+      "order": 28,
+      "arabic": "يَا مَوْصُوفاً بِغَيْرِ كُنْهٍ",
+      "tokens": [
+        {
+          "text": "يَا",
+          "contextualGloss": "O"
+        },
+        {
+          "text": "مَوْصُوفاً",
+          "contextualGloss": "described"
+        },
+        {
+          "text": "بِغَيْرِ",
+          "contextualGloss": "without"
+        },
+        {
+          "text": "كُنْهٍ",
+          "contextualGloss": "comprehending the essence"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.28",
+      "translation": {
+        "id": "en.poc.drbm.28",
+        "text": "O You who are described without comprehending Your essence,"
+      }
+    },
+    {
+      "id": "ar.drbm.29",
+      "structureNodeId": "paragraph.drbm.29",
+      "order": 29,
+      "arabic": "وَمَعْرُوفاً بِغَيْرِ شِبْهٍ",
+      "tokens": [
+        {
+          "text": "وَمَعْرُوفاً",
+          "contextualGloss": "and known"
+        },
+        {
+          "text": "بِغَيْرِ",
+          "contextualGloss": "without"
+        },
+        {
+          "text": "شِبْهٍ",
+          "contextualGloss": "likeness"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.29",
+      "translation": {
+        "id": "en.poc.drbm.29",
+        "text": "and known without likeness."
+      }
+    },
+    {
+      "id": "ar.drbm.30",
+      "structureNodeId": "paragraph.drbm.30",
+      "order": 30,
+      "arabic": "حَادَّ كُلِّ مَحْدُودٍ",
+      "tokens": [
+        {
+          "text": "حَادَّ",
+          "contextualGloss": "Setter of limits"
+        },
+        {
+          "text": "كُلِّ",
+          "contextualGloss": "of every"
+        },
+        {
+          "text": "مَحْدُودٍ",
+          "contextualGloss": "bounded thing"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.30",
+      "translation": {
+        "id": "en.poc.drbm.30",
+        "text": "O You who set the limits of everything bounded,"
+      }
+    },
+    {
+      "id": "ar.drbm.31",
+      "structureNodeId": "paragraph.drbm.31",
+      "order": 31,
+      "arabic": "وَشَاهِدَ كُلِّ مَشْهُودٍ",
+      "tokens": [
+        {
+          "text": "وَشَاهِدَ",
+          "contextualGloss": "and witness"
+        },
+        {
+          "text": "كُلِّ",
+          "contextualGloss": "of every"
+        },
+        {
+          "text": "مَشْهُودٍ",
+          "contextualGloss": "witnessed thing"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.31",
+      "translation": {
+        "id": "en.poc.drbm.31",
+        "text": "who witness everything witnessed,"
+      }
+    },
+    {
+      "id": "ar.drbm.32",
+      "structureNodeId": "paragraph.drbm.32",
+      "order": 32,
+      "arabic": "وَمُوجِدَ كُلِّ مَوْجُودٍ",
+      "tokens": [
+        {
+          "text": "وَمُوجِدَ",
+          "contextualGloss": "and bringer into being"
+        },
+        {
+          "text": "كُلِّ",
+          "contextualGloss": "of every"
+        },
+        {
+          "text": "مَوْجُودٍ",
+          "contextualGloss": "existent thing"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.32",
+      "translation": {
+        "id": "en.poc.drbm.32",
+        "text": "who bring every existent thing into being,"
+      }
+    },
+    {
+      "id": "ar.drbm.33",
+      "structureNodeId": "paragraph.drbm.33",
+      "order": 33,
+      "arabic": "وَمُحْصِيَ كُلِّ مَعْدُودٍ",
+      "tokens": [
+        {
+          "text": "وَمُحْصِيَ",
+          "contextualGloss": "and counter"
+        },
+        {
+          "text": "كُلِّ",
+          "contextualGloss": "of every"
+        },
+        {
+          "text": "مَعْدُودٍ",
+          "contextualGloss": "numbered thing"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.33",
+      "translation": {
+        "id": "en.poc.drbm.33",
+        "text": "who count every numbered thing,"
+      }
+    },
+    {
+      "id": "ar.drbm.34",
+      "structureNodeId": "paragraph.drbm.34",
+      "order": 34,
+      "arabic": "وَفَاقِدَ كُلِّ مَفْقُودٍ",
+      "tokens": [
+        {
+          "text": "وَفَاقِدَ",
+          "contextualGloss": "and Knower of"
+        },
+        {
+          "text": "كُلِّ",
+          "contextualGloss": "every"
+        },
+        {
+          "text": "مَفْقُودٍ",
+          "contextualGloss": "missing thing"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.34",
+      "translation": {
+        "id": "en.poc.drbm.34",
+        "text": "who know what is missing."
+      }
+    },
+    {
+      "id": "ar.drbm.35",
+      "structureNodeId": "paragraph.drbm.35",
+      "order": 35,
+      "arabic": "لَيْسَ دُونَكَ مِنْ مَعْبُودٍ",
+      "tokens": [
+        {
+          "text": "لَيْسَ",
+          "contextualGloss": "there is not"
+        },
+        {
+          "text": "دُونَكَ",
+          "contextualGloss": "besides You"
+        },
+        {
+          "text": "مِنْ",
+          "contextualGloss": "any"
+        },
+        {
+          "text": "مَعْبُودٍ",
+          "contextualGloss": "object of worship"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.35",
+      "translation": {
+        "id": "en.poc.drbm.35",
+        "text": "There is none worthy of worship besides You,"
+      }
+    },
+    {
+      "id": "ar.drbm.36",
+      "structureNodeId": "paragraph.drbm.36",
+      "order": 36,
+      "arabic": "أَهْلَ ٱلْكِبْرِيَاءِ وَٱلْجُودِ",
+      "tokens": [
+        {
+          "text": "أَهْلَ",
+          "contextualGloss": "Possessor of"
+        },
+        {
+          "text": "ٱلْكِبْرِيَاءِ",
+          "contextualGloss": "majesty"
+        },
+        {
+          "text": "وَٱلْجُودِ",
+          "contextualGloss": "and generosity"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.36",
+      "translation": {
+        "id": "en.poc.drbm.36",
+        "text": "O Possessor of majesty and generosity."
+      }
+    },
+    {
+      "id": "ar.drbm.37",
+      "structureNodeId": "paragraph.drbm.37",
+      "order": 37,
+      "arabic": "يَا مَنْ لا يُكَيَّفُ بِكَيْفٍ",
+      "tokens": [
+        {
+          "text": "يَا",
+          "contextualGloss": "O"
+        },
+        {
+          "text": "مَنْ",
+          "contextualGloss": "One who"
+        },
+        {
+          "text": "لا",
+          "contextualGloss": "not"
+        },
+        {
+          "text": "يُكَيَّفُ",
+          "contextualGloss": "is defined"
+        },
+        {
+          "text": "بِكَيْفٍ",
+          "contextualGloss": "by a how"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.37",
+      "translation": {
+        "id": "en.poc.drbm.37",
+        "text": "O You who cannot be defined by a “how”"
+      }
+    },
+    {
+      "id": "ar.drbm.38",
+      "structureNodeId": "paragraph.drbm.38",
+      "order": 38,
+      "arabic": "وَلاَ يُؤَيَّنُ بِأَيْنٍ",
+      "tokens": [
+        {
+          "text": "وَلاَ",
+          "contextualGloss": "and not"
+        },
+        {
+          "text": "يُؤَيَّنُ",
+          "contextualGloss": "is located"
+        },
+        {
+          "text": "بِأَيْنٍ",
+          "contextualGloss": "by a where"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.38",
+      "translation": {
+        "id": "en.poc.drbm.38",
+        "text": "or located by a “where.”"
+      }
+    },
+    {
+      "id": "ar.drbm.39",
+      "structureNodeId": "paragraph.drbm.39",
+      "order": 39,
+      "arabic": "يَا مُحْتَجِباً عَنْ كُلِّ عَيْنٍ",
+      "tokens": [
+        {
+          "text": "يَا",
+          "contextualGloss": "O"
+        },
+        {
+          "text": "مُحْتَجِباً",
+          "contextualGloss": "hidden"
+        },
+        {
+          "text": "عَنْ",
+          "contextualGloss": "from"
+        },
+        {
+          "text": "كُلِّ",
+          "contextualGloss": "every"
+        },
+        {
+          "text": "عَيْنٍ",
+          "contextualGloss": "eye"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.39",
+      "translation": {
+        "id": "en.poc.drbm.39",
+        "text": "O You who are hidden from every eye."
+      }
+    },
+    {
+      "id": "ar.drbm.40",
+      "structureNodeId": "paragraph.drbm.40",
+      "order": 40,
+      "arabic": "يَا دَيْمُومُ يَا قَيُّومُ وَعَالِمَ كُلِّ مَعْلُومٍ",
+      "tokens": [
+        {
+          "text": "يَا",
+          "contextualGloss": "O"
+        },
+        {
+          "text": "دَيْمُومُ",
+          "contextualGloss": "Everlasting One"
+        },
+        {
+          "text": "يَا",
+          "contextualGloss": "O"
+        },
+        {
+          "text": "قَيُّومُ",
+          "contextualGloss": "Sustainer of all"
+        },
+        {
+          "text": "وَعَالِمَ",
+          "contextualGloss": "and Knower"
+        },
+        {
+          "text": "كُلِّ",
+          "contextualGloss": "of every"
+        },
+        {
+          "text": "مَعْلُومٍ",
+          "contextualGloss": "known thing"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.40",
+      "translation": {
+        "id": "en.poc.drbm.40",
+        "text": "O Everlasting One, O Sustainer of all, Knower of everything known."
+      }
+    },
+    {
+      "id": "ar.drbm.41",
+      "structureNodeId": "paragraph.drbm.41",
+      "order": 41,
+      "arabic": "صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِهِ وَعَلَىٰ عِبَادِكَ ٱلْمُنْتَجَبِينَ",
+      "tokens": [
+        {
+          "text": "صَلِّ",
+          "contextualGloss": "send blessings"
+        },
+        {
+          "text": "عَلَىٰ",
+          "contextualGloss": "upon"
+        },
+        {
+          "text": "مُحَمَّدٍ",
+          "contextualGloss": "Muhammad"
+        },
+        {
+          "text": "وَآلِهِ",
+          "contextualGloss": "and his household"
+        },
+        {
+          "text": "وَعَلَىٰ",
+          "contextualGloss": "and upon"
+        },
+        {
+          "text": "عِبَادِكَ",
+          "contextualGloss": "Your servants"
+        },
+        {
+          "text": "ٱلْمُنْتَجَبِينَ",
+          "contextualGloss": "the chosen"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.41",
+      "translation": {
+        "id": "en.poc.drbm.41",
+        "text": "Bless Muhammad and his household and Your chosen servants,"
+      }
+    },
+    {
+      "id": "ar.drbm.42",
+      "structureNodeId": "paragraph.drbm.42",
+      "order": 42,
+      "arabic": "وَبَشَرِكَ ٱلْمُحْتَجِبِينَ",
+      "tokens": [
+        {
+          "text": "وَبَشَرِكَ",
+          "contextualGloss": "and Your human beings"
+        },
+        {
+          "text": "ٱلْمُحْتَجِبِينَ",
+          "contextualGloss": "the hidden"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.42",
+      "translation": {
+        "id": "en.poc.drbm.42",
+        "text": "Your human beings who are hidden from sight,"
+      }
+    },
+    {
+      "id": "ar.drbm.43",
+      "structureNodeId": "paragraph.drbm.43",
+      "order": 43,
+      "arabic": "وَمَلائِكَتِكَ ٱلْمُقَرَّبِينَ",
+      "tokens": [
+        {
+          "text": "وَمَلائِكَتِكَ",
+          "contextualGloss": "and Your angels"
+        },
+        {
+          "text": "ٱلْمُقَرَّبِينَ",
+          "contextualGloss": "those brought near"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.43",
+      "translation": {
+        "id": "en.poc.drbm.43",
+        "text": "Your angels brought near,"
+      }
+    },
+    {
+      "id": "ar.drbm.44",
+      "structureNodeId": "paragraph.drbm.44",
+      "order": 44,
+      "arabic": "وَٱلْبُهْمِ ٱلصَّافِّينَ ٱلْحَافِّينَ",
+      "tokens": [
+        {
+          "text": "وَٱلْبُهْمِ",
+          "contextualGloss": "and the valiant ones"
+        },
+        {
+          "text": "ٱلصَّافِّينَ",
+          "contextualGloss": "those in ranks"
+        },
+        {
+          "text": "ٱلْحَافِّينَ",
+          "contextualGloss": "those gathered round"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.44",
+      "translation": {
+        "id": "en.poc.drbm.44",
+        "text": "and the valiant ones standing in ranks and gathered round."
+      }
+    },
+    {
+      "id": "ar.drbm.45",
+      "structureNodeId": "paragraph.drbm.45",
+      "order": 45,
+      "arabic": "وَبَارِكْ لَنَا فِي شَهْرِنَا هٰذَا ٱلْمُرَجَّبِ ٱلْمُكَرَّمِ",
+      "tokens": [
+        {
+          "text": "وَبَارِكْ",
+          "contextualGloss": "and bless"
+        },
+        {
+          "text": "لَنَا",
+          "contextualGloss": "for us"
+        },
+        {
+          "text": "فِي",
+          "contextualGloss": "in"
+        },
+        {
+          "text": "شَهْرِنَا",
+          "contextualGloss": "our month"
+        },
+        {
+          "text": "هٰذَا",
+          "contextualGloss": "this"
+        },
+        {
+          "text": "ٱلْمُرَجَّبِ",
+          "contextualGloss": "the revered"
+        },
+        {
+          "text": "ٱلْمُكَرَّمِ",
+          "contextualGloss": "the honored"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.45",
+      "translation": {
+        "id": "en.poc.drbm.45",
+        "text": "Bless us in this revered and honored month of ours,"
+      }
+    },
+    {
+      "id": "ar.drbm.46",
+      "structureNodeId": "paragraph.drbm.46",
+      "order": 46,
+      "arabic": "وَمَا بَعْدَهُ مِنَ ٱلأَشْهُرِ ٱلْحُرُمِ",
+      "tokens": [
+        {
+          "text": "وَمَا",
+          "contextualGloss": "and what"
+        },
+        {
+          "text": "بَعْدَهُ",
+          "contextualGloss": "comes after it"
+        },
+        {
+          "text": "مِنَ",
+          "contextualGloss": "of"
+        },
+        {
+          "text": "ٱلأَشْهُرِ",
+          "contextualGloss": "the months"
+        },
+        {
+          "text": "ٱلْحُرُمِ",
+          "contextualGloss": "the sacred"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.46",
+      "translation": {
+        "id": "en.poc.drbm.46",
+        "text": "and in the sacred months that follow it."
+      }
+    },
+    {
+      "id": "ar.drbm.47",
+      "structureNodeId": "paragraph.drbm.47",
+      "order": 47,
+      "arabic": "وَأَسْبِغْ عَلَيْنَا فِيهِ ٱلنِّعَمَ",
+      "tokens": [
+        {
+          "text": "وَأَسْبِغْ",
+          "contextualGloss": "and lavish"
+        },
+        {
+          "text": "عَلَيْنَا",
+          "contextualGloss": "upon us"
+        },
+        {
+          "text": "فِيهِ",
+          "contextualGloss": "in it"
+        },
+        {
+          "text": "ٱلنِّعَمَ",
+          "contextualGloss": "the blessings"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.47",
+      "translation": {
+        "id": "en.poc.drbm.47",
+        "text": "Shower blessings upon us in it,"
+      }
+    },
+    {
+      "id": "ar.drbm.48",
+      "structureNodeId": "paragraph.drbm.48",
+      "order": 48,
+      "arabic": "وَأَجْزِلْ لَنَا فِيهِ ٱلْقِسَمَ",
+      "tokens": [
+        {
+          "text": "وَأَجْزِلْ",
+          "contextualGloss": "and make abundant"
+        },
+        {
+          "text": "لَنَا",
+          "contextualGloss": "for us"
+        },
+        {
+          "text": "فِيهِ",
+          "contextualGloss": "in it"
+        },
+        {
+          "text": "ٱلْقِسَمَ",
+          "contextualGloss": "the portions"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.48",
+      "translation": {
+        "id": "en.poc.drbm.48",
+        "text": "grant us abundant portions in it,"
+      }
+    },
+    {
+      "id": "ar.drbm.49",
+      "structureNodeId": "paragraph.drbm.49",
+      "order": 49,
+      "arabic": "وَأَبْرِرْ لَنَا فِيهِ ٱلْقَسَمَ",
+      "tokens": [
+        {
+          "text": "وَأَبْرِرْ",
+          "contextualGloss": "and fulfill"
+        },
+        {
+          "text": "لَنَا",
+          "contextualGloss": "for us"
+        },
+        {
+          "text": "فِيهِ",
+          "contextualGloss": "in it"
+        },
+        {
+          "text": "ٱلْقَسَمَ",
+          "contextualGloss": "the oath"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.49",
+      "translation": {
+        "id": "en.poc.drbm.49",
+        "text": "and fulfill the oath for us in it,"
+      }
+    },
+    {
+      "id": "ar.drbm.50",
+      "structureNodeId": "paragraph.drbm.50",
+      "order": 50,
+      "arabic": "بِٱسْمِكَ ٱلأَعْظَمِ ٱلأَعْظَمِ ٱلأَجَلِّ ٱلأَكْرَمِ",
+      "tokens": [
+        {
+          "text": "بِٱسْمِكَ",
+          "contextualGloss": "by Your Name"
+        },
+        {
+          "text": "ٱلأَعْظَمِ",
+          "contextualGloss": "the Greatest"
+        },
+        {
+          "text": "ٱلأَعْظَمِ",
+          "contextualGloss": "the Greatest"
+        },
+        {
+          "text": "ٱلأَجَلِّ",
+          "contextualGloss": "the Most Majestic"
+        },
+        {
+          "text": "ٱلأَكْرَمِ",
+          "contextualGloss": "the Most Generous"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.50",
+      "translation": {
+        "id": "en.poc.drbm.50",
+        "text": "by Your Name, the Greatest, the Greatest, the Most Majestic, the Most Generous,"
+      }
+    },
+    {
+      "id": "ar.drbm.51",
+      "structureNodeId": "paragraph.drbm.51",
+      "order": 51,
+      "arabic": "ٱلَّذِي وَضَعْتَهُ عَلَىٰ ٱلنَّهَارِ فَأَضَاءَ",
+      "tokens": [
+        {
+          "text": "ٱلَّذِي",
+          "contextualGloss": "which"
+        },
+        {
+          "text": "وَضَعْتَهُ",
+          "contextualGloss": "You placed it"
+        },
+        {
+          "text": "عَلَىٰ",
+          "contextualGloss": "upon"
+        },
+        {
+          "text": "ٱلنَّهَارِ",
+          "contextualGloss": "the day"
+        },
+        {
+          "text": "فَأَضَاءَ",
+          "contextualGloss": "so it shone"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.51",
+      "translation": {
+        "id": "en.poc.drbm.51",
+        "text": "which You placed upon the day, and it shone,"
+      }
+    },
+    {
+      "id": "ar.drbm.52",
+      "structureNodeId": "paragraph.drbm.52",
+      "order": 52,
+      "arabic": "وَعَلَىٰ ٱللَّيْلِ فَأَظْلَمَ",
+      "tokens": [
+        {
+          "text": "وَعَلَىٰ",
+          "contextualGloss": "and upon"
+        },
+        {
+          "text": "ٱللَّيْلِ",
+          "contextualGloss": "the night"
+        },
+        {
+          "text": "فَأَظْلَمَ",
+          "contextualGloss": "so it grew dark"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.52",
+      "translation": {
+        "id": "en.poc.drbm.52",
+        "text": "and upon the night, and it grew dark."
+      }
+    },
+    {
+      "id": "ar.drbm.53",
+      "structureNodeId": "paragraph.drbm.53",
+      "order": 53,
+      "arabic": "وَٱغْفِرْ لَنَا مَا تَعْلَمُ مِنَّا وَمَا لا نَعْلَمُ",
+      "tokens": [
+        {
+          "text": "وَٱغْفِرْ",
+          "contextualGloss": "and forgive"
+        },
+        {
+          "text": "لَنَا",
+          "contextualGloss": "for us"
+        },
+        {
+          "text": "مَا",
+          "contextualGloss": "what"
+        },
+        {
+          "text": "تَعْلَمُ",
+          "contextualGloss": "You know"
+        },
+        {
+          "text": "مِنَّا",
+          "contextualGloss": "of us"
+        },
+        {
+          "text": "وَمَا",
+          "contextualGloss": "and what"
+        },
+        {
+          "text": "لا",
+          "contextualGloss": "not"
+        },
+        {
+          "text": "نَعْلَمُ",
+          "contextualGloss": "we know"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.53",
+      "translation": {
+        "id": "en.poc.drbm.53",
+        "text": "Forgive us what You know of us and what we do not know."
+      }
+    },
+    {
+      "id": "ar.drbm.54",
+      "structureNodeId": "paragraph.drbm.54",
+      "order": 54,
+      "arabic": "وَٱعْصِمْنَا مِنَ ٱلذُّنُوبِ خَيْرَ ٱلْعِصَمِ",
+      "tokens": [
+        {
+          "text": "وَٱعْصِمْنَا",
+          "contextualGloss": "and guard us"
+        },
+        {
+          "text": "مِنَ",
+          "contextualGloss": "from"
+        },
+        {
+          "text": "ٱلذُّنُوبِ",
+          "contextualGloss": "the sins"
+        },
+        {
+          "text": "خَيْرَ",
+          "contextualGloss": "the best of"
+        },
+        {
+          "text": "ٱلْعِصَمِ",
+          "contextualGloss": "protections"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.54",
+      "translation": {
+        "id": "en.poc.drbm.54",
+        "text": "Guard us from sins with the best protection."
+      }
+    },
+    {
+      "id": "ar.drbm.55",
+      "structureNodeId": "paragraph.drbm.55",
+      "order": 55,
+      "arabic": "وَٱكْفِنَا كَوَافِيَ قَدَرِكَ",
+      "tokens": [
+        {
+          "text": "وَٱكْفِنَا",
+          "contextualGloss": "and spare us"
+        },
+        {
+          "text": "كَوَافِيَ",
+          "contextualGloss": "the trials of"
+        },
+        {
+          "text": "قَدَرِكَ",
+          "contextualGloss": "Your decree"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.55",
+      "translation": {
+        "id": "en.poc.drbm.55",
+        "text": "Spare us the trials of Your decree."
+      }
+    },
+    {
+      "id": "ar.drbm.56",
+      "structureNodeId": "paragraph.drbm.56",
+      "order": 56,
+      "arabic": "وَٱمْنُنْ عَلَيْنَا بِحُسْنِ نَظَرِكَ",
+      "tokens": [
+        {
+          "text": "وَٱمْنُنْ",
+          "contextualGloss": "and favor"
+        },
+        {
+          "text": "عَلَيْنَا",
+          "contextualGloss": "upon us"
+        },
+        {
+          "text": "بِحُسْنِ",
+          "contextualGloss": "with the goodness of"
+        },
+        {
+          "text": "نَظَرِكَ",
+          "contextualGloss": "Your regard"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.56",
+      "translation": {
+        "id": "en.poc.drbm.56",
+        "text": "Favor us with Your gracious regard."
+      }
+    },
+    {
+      "id": "ar.drbm.57",
+      "structureNodeId": "paragraph.drbm.57",
+      "order": 57,
+      "arabic": "وَلاَ تَكِلْنَا إلَىٰ غَيْرِكَ",
+      "tokens": [
+        {
+          "text": "وَلاَ",
+          "contextualGloss": "and do not"
+        },
+        {
+          "text": "تَكِلْنَا",
+          "contextualGloss": "entrust us"
+        },
+        {
+          "text": "إلَىٰ",
+          "contextualGloss": "to"
+        },
+        {
+          "text": "غَيْرِكَ",
+          "contextualGloss": "other than You"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.57",
+      "translation": {
+        "id": "en.poc.drbm.57",
+        "text": "Do not entrust us to anyone other than You."
+      }
+    },
+    {
+      "id": "ar.drbm.58",
+      "structureNodeId": "paragraph.drbm.58",
+      "order": 58,
+      "arabic": "وَلاَ تَمْنَعْنَا مِنْ خَيْرِكَ",
+      "tokens": [
+        {
+          "text": "وَلاَ",
+          "contextualGloss": "and do not"
+        },
+        {
+          "text": "تَمْنَعْنَا",
+          "contextualGloss": "deprive us"
+        },
+        {
+          "text": "مِنْ",
+          "contextualGloss": "of"
+        },
+        {
+          "text": "خَيْرِكَ",
+          "contextualGloss": "Your goodness"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.58",
+      "translation": {
+        "id": "en.poc.drbm.58",
+        "text": "Do not withhold Your goodness from us."
+      }
+    },
+    {
+      "id": "ar.drbm.59",
+      "structureNodeId": "paragraph.drbm.59",
+      "order": 59,
+      "arabic": "وَبَارِكْ لَنَا فِيمَا كَتَبْتَهُ لَنَا مِنْ أَعْمَارِنَا",
+      "tokens": [
+        {
+          "text": "وَبَارِكْ",
+          "contextualGloss": "and bless"
+        },
+        {
+          "text": "لَنَا",
+          "contextualGloss": "for us"
+        },
+        {
+          "text": "فِيمَا",
+          "contextualGloss": "in what"
+        },
+        {
+          "text": "كَتَبْتَهُ",
+          "contextualGloss": "You wrote it"
+        },
+        {
+          "text": "لَنَا",
+          "contextualGloss": "for us"
+        },
+        {
+          "text": "مِنْ",
+          "contextualGloss": "of"
+        },
+        {
+          "text": "أَعْمَارِنَا",
+          "contextualGloss": "our lifespans"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.59",
+      "translation": {
+        "id": "en.poc.drbm.59",
+        "text": "Bless us in the span of life You have written for us."
+      }
+    },
+    {
+      "id": "ar.drbm.60",
+      "structureNodeId": "paragraph.drbm.60",
+      "order": 60,
+      "arabic": "وَأَصْلِحْ لَنَا خَبِيئَةَ أَسْرَارِنَا",
+      "tokens": [
+        {
+          "text": "وَأَصْلِحْ",
+          "contextualGloss": "and set right"
+        },
+        {
+          "text": "لَنَا",
+          "contextualGloss": "for us"
+        },
+        {
+          "text": "خَبِيئَةَ",
+          "contextualGloss": "the hidden part of"
+        },
+        {
+          "text": "أَسْرَارِنَا",
+          "contextualGloss": "our secrets"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.60",
+      "translation": {
+        "id": "en.poc.drbm.60",
+        "text": "Set right what lies hidden in our hearts."
+      }
+    },
+    {
+      "id": "ar.drbm.61",
+      "structureNodeId": "paragraph.drbm.61",
+      "order": 61,
+      "arabic": "وَأَعْطِنَا مِنْكَ ٱلأَمَانَ",
+      "tokens": [
+        {
+          "text": "وَأَعْطِنَا",
+          "contextualGloss": "and grant us"
+        },
+        {
+          "text": "مِنْكَ",
+          "contextualGloss": "from You"
+        },
+        {
+          "text": "ٱلأَمَانَ",
+          "contextualGloss": "safety"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.61",
+      "translation": {
+        "id": "en.poc.drbm.61",
+        "text": "Grant us safety from You."
+      }
+    },
+    {
+      "id": "ar.drbm.62",
+      "structureNodeId": "paragraph.drbm.62",
+      "order": 62,
+      "arabic": "وَٱسْتَعْمِلْنَا بِحُسْنِ ٱلإِيـمَانِ",
+      "tokens": [
+        {
+          "text": "وَٱسْتَعْمِلْنَا",
+          "contextualGloss": "and employ us"
+        },
+        {
+          "text": "بِحُسْنِ",
+          "contextualGloss": "with the excellence of"
+        },
+        {
+          "text": "ٱلإِيـمَانِ",
+          "contextualGloss": "faith"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.62",
+      "translation": {
+        "id": "en.poc.drbm.62",
+        "text": "Put us to work in the excellence of faith."
+      }
+    },
+    {
+      "id": "ar.drbm.63",
+      "structureNodeId": "paragraph.drbm.63",
+      "order": 63,
+      "arabic": "وَبَلِّغْنَا شَهْرَ ٱلصِّيَامِ",
+      "tokens": [
+        {
+          "text": "وَبَلِّغْنَا",
+          "contextualGloss": "and let us reach"
+        },
+        {
+          "text": "شَهْرَ",
+          "contextualGloss": "the month of"
+        },
+        {
+          "text": "ٱلصِّيَامِ",
+          "contextualGloss": "fasting"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.63",
+      "translation": {
+        "id": "en.poc.drbm.63",
+        "text": "Let us reach the month of fasting"
+      }
+    },
+    {
+      "id": "ar.drbm.64",
+      "structureNodeId": "paragraph.drbm.64",
+      "order": 64,
+      "arabic": "وَمَا بَعْدَهُ مِنَ ٱلأَيَّامِ وَٱلأَعْوَامِ",
+      "tokens": [
+        {
+          "text": "وَمَا",
+          "contextualGloss": "and what"
+        },
+        {
+          "text": "بَعْدَهُ",
+          "contextualGloss": "comes after it"
+        },
+        {
+          "text": "مِنَ",
+          "contextualGloss": "of"
+        },
+        {
+          "text": "ٱلأَيَّامِ",
+          "contextualGloss": "the days"
+        },
+        {
+          "text": "وَٱلأَعْوَامِ",
+          "contextualGloss": "and the years"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.64",
+      "translation": {
+        "id": "en.poc.drbm.64",
+        "text": "and the days and years that follow it,"
+      }
+    },
+    {
+      "id": "ar.drbm.65",
+      "structureNodeId": "paragraph.drbm.65",
+      "order": 65,
+      "arabic": "يَا ذَا ٱلْجَلالِ وَٱلإِكْرَامِ",
+      "tokens": [
+        {
+          "text": "يَا",
+          "contextualGloss": "O"
+        },
+        {
+          "text": "ذَا",
+          "contextualGloss": "Possessor of"
+        },
+        {
+          "text": "ٱلْجَلالِ",
+          "contextualGloss": "Majesty"
+        },
+        {
+          "text": "وَٱلإِكْرَامِ",
+          "contextualGloss": "and Honor"
+        }
+      ],
+      "glossUnitId": "en.gloss.drbm.65",
+      "translation": {
+        "id": "en.poc.drbm.65",
+        "text": "O Possessor of Majesty and Honor."
+      }
+    }
+  ],
+  "lexicon": {
+    "lexemes": [],
+    "roots": []
+  },
+  "provenance": [
+    {
+      "id": "prov.source",
+      "label": "Duas.org Rajab daily supplications, no. 5",
+      "sourceUrl": "https://www.duas.org/mobile/rajab-everyday.html#collapse17",
+      "retrievedAt": "2026-12-11T15:42:59.308934Z",
+      "attribution": "Duas.org",
+      "method": "imported",
+      "notes": "Arabic and line divisions from supplication no. 5, with whitespace normalization and a stray vowel mark adjusted in the closing line."
+    },
+    {
+      "id": "prov.machine",
+      "label": "Codex English translation",
+      "method": "machine-generated"
+    }
+  ],
+  "metadata": {
+    "unitCount": 65,
+    "wordCount": 266
+  }
+}
